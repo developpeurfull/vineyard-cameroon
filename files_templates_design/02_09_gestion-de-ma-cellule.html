@@ -1,0 +1,385 @@
+<!-- Gestion de ma Cellule -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vineyard Cameroun - Gestion Cellules</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#efdbff",
+              "on-error": "#ffffff",
+              "tertiary": "#432a00",
+              "on-background": "#1e1a21",
+              "on-tertiary-fixed-variant": "#614001",
+              "tertiary-fixed-dim": "#f0be76",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "on-surface": "#1e1a21",
+              "inverse-on-surface": "#f6eef7",
+              "error": "#ba1a1a",
+              "surface-tint": "#7548a9",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-secondary-container": "#735a00",
+              "on-secondary-fixed": "#241a00",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "surface": "#fff7ff",
+              "secondary-fixed": "#ffe08e",
+              "tertiary-container": "#603f00",
+              "primary-fixed-dim": "#dbb8ff",
+              "on-surface-variant": "#4b4451",
+              "surface-container": "#f4ebf5",
+              "outline": "#7c7482",
+              "surface-container-highest": "#e8e0e9",
+              "secondary": "#755b00",
+              "surface-dim": "#dfd7e1",
+              "surface-container-high": "#eee6ef",
+              "background": "#fff7ff",
+              "on-tertiary-fixed": "#291800",
+              "on-tertiary-container": "#dbab65",
+              "inverse-surface": "#332f36",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f9f1fa",
+              "primary": "#431076",
+              "surface-bright": "#fff7ff",
+              "tertiary-fixed": "#ffddb1",
+              "on-secondary-fixed-variant": "#584400",
+              "secondary-fixed-dim": "#ecc246",
+              "secondary-container": "#fed255",
+              "primary-container": "#5b2d8e",
+              "outline-variant": "#cdc3d2",
+              "on-primary-fixed": "#2b0053",
+              "inverse-primary": "#dbb8ff",
+              "on-primary-container": "#cda0ff",
+              "surface-variant": "#e8e0e9"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.glass-nav {
+    background: rgba(255, 247, 255, 0.8);
+    backdrop-filter: blur(12px)
+    }
+.texture-overlay {
+    position: relative
+    }
+.texture-overlay::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBl6c5oXa5Rzx6q1i0_EMo1Rucp6Yk6OrVJMIJxxRn-WnwVVk5uAJwRQFqxeByMXWB-P2WuJ0gphuCCyoCfqPUKeQl_wsID5XowMdiSNxj_tP3EuALVDPTHXMkULC5UMkRX5VJ73Vmtzf8DcZBD_UcrU1mfMC2FdquIvPKUXdUqe4Qejjw82ANczhFEr_3DrHiR3oun8FTD0zJXHxZBwrswe0wH99C5jW4PuB37rs9j88tdRaHHLWcHe9eAOKVVwLEqE35oKsXpoha3)
+    }</style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- SideNavBar (Execution from JSON) -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900 flex flex-col h-full py-6 z-40 hidden md:flex">
+<div class="px-6 mb-8">
+<h1 class="font-headline font-bold text-[#5B2D8E] text-xl leading-tight">Gestion Cellules</h1>
+<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Ethos Cameroun</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center px-4 py-3 mx-2 bg-[#5B2D8E] text-white rounded-lg hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-sm font-medium">Tableau de bord</span>
+</a>
+<a class="flex items-center px-4 py-3 mx-2 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="groups">groups</span>
+<span class="font-['Inter'] text-sm font-medium">Mes Cellules</span>
+</a>
+<a class="flex items-center px-4 py-3 mx-2 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Inter'] text-sm font-medium">Calendrier</span>
+</a>
+<a class="flex items-center px-4 py-3 mx-2 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="person_search">person_search</span>
+<span class="font-['Inter'] text-sm font-medium">Membres</span>
+</a>
+<a class="flex items-center px-4 py-3 mx-2 text-slate-500 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-800 hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined mr-3" data-icon="settings">settings</span>
+<span class="font-['Inter'] text-sm font-medium">Paramètres</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full flex items-center justify-center gap-2 bg-primary-container text-white py-3 rounded-xl font-label shadow-lg hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                Nouvelle Cellule
+            </button>
+<div class="mt-6 flex items-center gap-3 px-2 border-t border-slate-200 pt-6">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-bold">JD</div>
+<div>
+<p class="text-sm font-bold text-primary">Jean Dupont</p>
+<p class="text-xs text-slate-500">Responsable Zone 3</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 min-h-screen texture-overlay">
+<!-- Top Navigation (Hybrid Implementation) -->
+<header class="sticky top-0 z-30 glass-nav px-6 py-4 flex justify-between items-center max-w-7xl mx-auto shadow-sm">
+<div>
+<h2 class="font-headline font-bold italic text-2xl text-[#5B2D8E]">Cellule de l'Espoir</h2>
+<p class="text-sm text-on-surface-variant">Zone 3 • Akwa, Douala</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-primary hover:bg-primary-fixed rounded-full transition-colors relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<div class="hidden sm:flex gap-2">
+<button class="bg-[#25D366] text-white px-4 py-2 rounded-lg flex items-center gap-2 font-label text-sm shadow-md hover:scale-95 transition-transform">
+<span class="material-symbols-outlined text-base" data-icon="chat">chat</span>
+                        WhatsApp Groupe
+                    </button>
+</div>
+</div>
+</header>
+<div class="px-6 py-8 max-w-7xl mx-auto space-y-8">
+<!-- Hero Stats Bento Row -->
+<section class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-primary-container text-on-primary-container p-6 rounded-2xl shadow-xl flex flex-col justify-between overflow-hidden relative">
+<div class="z-10">
+<span class="font-label text-xs uppercase tracking-widest opacity-80">Prochaine Rencontre</span>
+<h3 class="font-headline text-3xl font-bold mt-2">Vendredi, 18 Octobre</h3>
+<p class="mt-2 text-lg font-light opacity-90">Thème: "La puissance de la prière en communauté"</p>
+<div class="mt-6 flex items-center gap-4">
+<span class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm">
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span> 18:30
+                            </span>
+<span class="flex items-center gap-1 bg-white/20 px-3 py-1 rounded-full text-sm">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Domicile Famille Eboa
+                            </span>
+</div>
+</div>
+<div class="absolute right-[-20px] bottom-[-20px] opacity-10">
+<span class="material-symbols-outlined text-[160px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between">
+<div>
+<span class="text-secondary font-bold text-sm italic">Membres Actifs</span>
+<p class="text-5xl font-headline font-bold text-primary mt-2">24</p>
+</div>
+<div class="flex -space-x-2 mt-4">
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="portrait of a smiling young woman in natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4iStoFCD4aUp-MxjMmHqKFPCLj_PxCvRzRloK81j3i0-LXEU1aXe45vE9DMe31E5JY0Izf1ZBgFYlft3sgOhCpUS9aPHVgFgW2oxVnL2DoDRrN-5Fx9bHOWgYtAj6DntZSmUCMbb_TwECMQjlqV0lp9FL_xtmHh_PUWN6sj5oU7VzwUk-jOIqH0qka4-GenXz6togrWf_VKplyf8dzbKEwWuUuKIfUY7Ij-1ecg1kIN4MhOfc0KSBBvwpUogEz0GJwqncXXXCX22k"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="portrait of a middle aged man with glasses and professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClxsRJIvLHBINtMcQZvGobasin4_rdpKHmlO7GPauF_iY2v9TWZsYBm7lSAJxgJBJPQ5mtbyifkrtZVOu80jenhNDYj_S5x-oDpT8LX5FXObJNe6Qjs3xF_I7KeMlPUacDkruFb5zXpxFhs3iwixo8Bjayxc3orp4eLEBLsox7Qkcx1HGUtRCmIuzL_zECO44DT_NkGlUvAvwfSIzDxeh8ihxBbkwZxGggvwFuHfzbn-9kGh4RSOBORbWqk40-1Pph5k7FAgilAR9S"/>
+<img class="w-8 h-8 rounded-full border-2 border-white object-cover" data-alt="close up of a confident young man in bright setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbcyGoj1YdRvS8N1ZhHn3-I3ivOdlmJAhAI_QkttOi_s3_crAGwqQDbi36NM4cZElaTP9hXmgynMMOb-chrdBDlC_x9T4bUstBPxaJRnSLe4p4BOopnWlp_h_ugQKb2XEOr4WT_iCBwx-EfUuSME4cIKAs9wMtnACuJPmxnMWQZDA1Ek1jzHgKLuM72uFS4gvwOdHdokTTMxWvwryYrFoFuX62jEu88LLKBdzryXaD5AMgIS4sRWFQo7Jb55nhmCRk2b89wHbtOD9V"/>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center text-[10px] font-bold">+21</div>
+</div>
+</div>
+<div class="bg-secondary-container p-6 rounded-2xl flex flex-col justify-between">
+<div>
+<span class="text-on-secondary-container font-bold text-sm italic">Présence Moyenne</span>
+<p class="text-5xl font-headline font-bold text-on-secondary-container mt-2">92%</p>
+</div>
+<div class="h-1.5 w-full bg-white/30 rounded-full overflow-hidden">
+<div class="h-full bg-on-secondary-container w-[92%]"></div>
+</div>
+</div>
+</section>
+<!-- Main Interactive Area -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Members List -->
+<section class="lg:col-span-2 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="font-headline text-2xl font-bold text-primary">Membres de la Cellule</h3>
+<div class="flex gap-2">
+<button class="p-2 bg-surface-container rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined" data-icon="filter_list">filter_list</span>
+</button>
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-label text-sm">Inviter</button>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-surface-container-highest">
+<table class="w-full text-left">
+<thead class="bg-surface-container-low text-on-surface-variant text-xs uppercase tracking-widest">
+<tr>
+<th class="px-6 py-4 font-semibold">Membre</th>
+<th class="px-6 py-4 font-semibold">Statut</th>
+<th class="px-6 py-4 font-semibold">Dernière Présence</th>
+<th class="px-6 py-4 font-semibold">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest">
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="portrait of an african woman with a kind expression and natural hairstyle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLu-Onq3yRMqG4rIwYedTE3FMBSw2m65d9Pi8X09KlazBo6ZFtaiTHtfTyM937Nxzmgpzv68dpCuDIElGT3Zv1dzSseaD3UzPp8tOHQmoIQ_JR42q3K7aJFEFOmTL_GaUPHZTSpNorMmM2sH2NvZkaRIUH5zJXHjxVlRhZE9gJLn75t00xcK0ift7T-HG2MOmQaIbkHxhbskWQRsFkGwxTfXJaw0N1x2u748L5Uloh-W5eXMeDn_Aiwy1P-TJ9nT1NTqjVXVz4AhVm"/>
+<div>
+<p class="font-bold text-primary">Alice Mbarga</p>
+<p class="text-xs text-on-surface-variant">Hôte • Bonapriso</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold rounded-full uppercase">Actif</span>
+</td>
+<td class="px-6 py-4 text-sm text-on-surface-variant italic">11 Octobre 2024</td>
+<td class="px-6 py-4">
+<div class="flex gap-2">
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="mail">mail</span></button>
+<button class="text-secondary hover:text-on-secondary-container"><span class="material-symbols-outlined text-lg" data-icon="call">call</span></button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-bold">EK</div>
+<div>
+<p class="font-bold text-primary">Emmanuel Kotto</p>
+<p class="text-xs text-on-surface-variant">Membre • Deido</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-green-100 text-green-700 text-[10px] font-bold rounded-full uppercase">Actif</span>
+</td>
+<td class="px-6 py-4 text-sm text-on-surface-variant italic">11 Octobre 2024</td>
+<td class="px-6 py-4">
+<div class="flex gap-2">
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="mail">mail</span></button>
+<button class="text-secondary hover:text-on-secondary-container"><span class="material-symbols-outlined text-lg" data-icon="call">call</span></button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-lowest transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="portrait of a bearded man with a soft smile and warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHf-rkIIba0LnaMtPlWa-g-tQuvAOcV83EF5gtREzk18jcRAEAFykDYaY_-7b5QoNoZeMnFM6nwMffAxrQtwsbbNYnMvW2b6BVFPdekukeYURkRPoyVwPBqhP-w7Hw1MCIuGaMIwzniXtar8PvuT0obdk6LNP1u7-ljgxJjh9aRWvTr69lTO0mKuCw5mgiZbnt7t3NUSsNRfo4VRDZFxtYMu-4QqHdYIr6k5_yva8qGYIGnH3352mA9qmRizLhalaIIxH7RMl3u0A0"/>
+<div>
+<p class="font-bold text-primary">Samuel Nlend</p>
+<p class="text-xs text-on-surface-variant">Membre • Akwa</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="px-2 py-1 bg-amber-100 text-amber-700 text-[10px] font-bold rounded-full uppercase">Absent (2)</span>
+</td>
+<td class="px-6 py-4 text-sm text-on-surface-variant italic">27 Septembre 2024</td>
+<td class="px-6 py-4">
+<div class="flex gap-2">
+<button class="text-primary hover:text-primary-container"><span class="material-symbols-outlined text-lg" data-icon="mail">mail</span></button>
+<button class="text-secondary hover:text-on-secondary-container"><span class="material-symbols-outlined text-lg" data-icon="call">call</span></button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="bg-surface-container-low px-6 py-3 flex justify-center">
+<button class="text-xs font-label text-primary uppercase tracking-widest hover:underline">Voir tous les membres</button>
+</div>
+</div>
+</section>
+<!-- Activity & Reports -->
+<aside class="space-y-8">
+<!-- Reports Section -->
+<div class="bg-surface-container-highest p-6 rounded-2xl space-y-4 shadow-lg border border-primary-fixed">
+<h4 class="font-headline text-xl font-bold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+                            Rapports de visite
+                        </h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">Soumettez vos rapports après chaque réunion pour le suivi pastoral.</p>
+<div class="space-y-3 mt-4">
+<button class="w-full bg-white text-primary border border-primary-fixed py-3 rounded-xl text-sm font-bold flex items-center justify-center gap-2 hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="description">description</span>
+                                Rapport du 11/10
+                            </button>
+<button class="w-full bg-primary text-white py-4 rounded-xl text-sm font-bold flex items-center justify-center gap-2 shadow-md hover:scale-[1.02] transition-transform">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                                Nouveau Rapport
+                            </button>
+</div>
+</div>
+<!-- Prayer Requests -->
+<div class="bg-white p-6 rounded-2xl space-y-4 shadow-lg border-l-4 border-secondary">
+<h4 class="font-headline text-xl font-bold text-secondary flex items-center gap-2 italic">
+                            Requêtes de Prière
+                        </h4>
+<div class="space-y-4 overflow-y-auto max-h-[300px] pr-2">
+<div class="bg-surface-container-low p-3 rounded-lg">
+<p class="text-xs font-bold text-primary">Alice M.</p>
+<p class="text-sm italic mt-1 text-on-surface">"Prière pour ma mère qui subit une intervention lundi prochain."</p>
+<p class="text-[10px] text-on-surface-variant mt-2">Il y a 2 heures</p>
+</div>
+<div class="bg-surface-container-low p-3 rounded-lg">
+<p class="text-xs font-bold text-primary">Samuel N.</p>
+<p class="text-sm italic mt-1 text-on-surface">"Action de grâce pour le nouvel emploi trouvé après 6 mois."</p>
+<p class="text-[10px] text-on-surface-variant mt-2">Hier</p>
+</div>
+</div>
+<button class="w-full text-center py-2 text-xs font-label text-secondary uppercase tracking-widest hover:text-primary transition-colors">
+                            Voir toutes les requêtes
+                        </button>
+</div>
+<!-- Communication Tools -->
+<div class="bg-primary-container p-6 rounded-2xl text-white shadow-xl">
+<h4 class="font-label text-sm font-bold mb-4 uppercase tracking-tighter">Communication Groupée</h4>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-white/10 p-4 rounded-xl flex flex-col items-center gap-2 cursor-pointer hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="sms">sms</span>
+<span class="text-[10px] font-bold">SMS Bulk</span>
+</div>
+<div class="bg-[#25D366] p-4 rounded-xl flex flex-col items-center gap-2 cursor-pointer hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-3xl" data-icon="chat">chat</span>
+<span class="text-[10px] font-bold">WhatsApp</span>
+</div>
+<div class="bg-white/10 p-4 rounded-xl flex flex-col items-center gap-2 cursor-pointer hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="mail">mail</span>
+<span class="text-[10px] font-bold">E-mail</span>
+</div>
+<div class="bg-white/10 p-4 rounded-xl flex flex-col items-center gap-2 cursor-pointer hover:bg-white/20 transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="campaign">campaign</span>
+<span class="text-[10px] font-bold">Annonces</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Footer (Execution from JSON) -->
+<footer class="w-full border-t border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 mt-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 w-full max-w-7xl mx-auto">
+<div class="mb-6 md:mb-0">
+<p class="font-['Noto_Serif'] italic text-[#C9A227] text-lg font-bold">Vineyard Cameroun</p>
+<p class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 dark:text-slate-600 mt-2">© 2024 Vineyard Cameroun. La Modern Liturgie.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 dark:text-slate-600 hover:text-[#5B2D8E] dark:hover:text-[#FBBF24] transition-colors duration-200" href="#">Mentions Légales</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 dark:text-slate-600 hover:text-[#5B2D8E] dark:hover:text-[#FBBF24] transition-colors duration-200" href="#">Contact</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 dark:text-slate-600 hover:text-[#5B2D8E] dark:hover:text-[#FBBF24] transition-colors duration-200" href="#">Donations</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 dark:text-slate-600 hover:text-[#5B2D8E] dark:hover:text-[#FBBF24] transition-colors duration-200" href="#">Confidentialité</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Floating Action for Mobile (Hidden on Desktop) -->
+<button class="md:hidden fixed bottom-6 right-6 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center z-50">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</body></html>

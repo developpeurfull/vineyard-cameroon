@@ -1,0 +1,298 @@
+<!-- Culte en Direct - Vineyard Cameroun (Refonte) -->
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#f6eef7",
+              "surface-tint": "#7548a9",
+              "on-surface-variant": "#4b4451",
+              "primary-fixed-dim": "#dbb8ff",
+              "tertiary": "#432a00",
+              "outline-variant": "#cdc3d2",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#735a00",
+              "secondary": "#755b00",
+              "primary": "#431076",
+              "outline": "#7c7482",
+              "on-tertiary-fixed": "#291800",
+              "surface-dim": "#dfd7e1",
+              "on-tertiary-container": "#dbab65",
+              "on-secondary-fixed": "#241a00",
+              "surface-bright": "#fff7ff",
+              "background": "#fff7ff",
+              "on-primary-fixed": "#2b0053",
+              "surface-container-low": "#f9f1fa",
+              "surface": "#fff7ff",
+              "inverse-primary": "#dbb8ff",
+              "error": "#ba1a1a",
+              "error-container": "#ffdad6",
+              "on-background": "#1e1a21",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe08e",
+              "tertiary-fixed": "#ffddb1",
+              "secondary-container": "#fed255",
+              "inverse-surface": "#332f36",
+              "primary-fixed": "#efdbff",
+              "on-tertiary-fixed-variant": "#614001",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "surface-variant": "#e8e0e9",
+              "on-primary-container": "#cda0ff",
+              "tertiary-fixed-dim": "#f0be76",
+              "on-primary": "#ffffff",
+              "on-surface": "#1e1a21",
+              "secondary-fixed-dim": "#ecc246",
+              "primary-container": "#5b2d8e",
+              "tertiary-container": "#603f00",
+              "surface-container-highest": "#e8e0e9",
+              "on-secondary-fixed-variant": "#584400",
+              "surface-container-high": "#eee6ef",
+              "on-error": "#ffffff",
+              "surface-container": "#f4ebf5"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.8rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.glass-nav {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 247, 255, 0.8)
+    }
+.grainy-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBurE2HCfvGf7VHy3lCnHW2jDWhAsFZA3V-Gf5n-E2-moRVlspNf7FvPBHp0bBv49WC2EMK0aD9cKXe7U0xuYiXUM5znZLl4ms_ZoOsv5nYzqDsU498gpJykoAAFLVUCYLu1XrR2XQyNLb9O8EQumiui7fIMAh0H5_dggeFKosGWqL594gavzBk2-qwjPrneasUdN76DjwgybLm_1sCrjBlNkmoPXsFRRVw_z5gomzxb7ckszmi75eoPNWrLaLRUWIitYB3_lOgQcEn);
+    opacity: 0.03
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold text-[#431076] dark:text-purple-300 italic font-headline">
+                Vineyard Cameroun
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors font-label font-medium" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors font-label font-medium" href="#">Events</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors font-label font-medium" href="#">Sermons</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors font-label font-medium" href="#">Ministries</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-bold shadow-lg hover:scale-95 transition-transform">Donate</button>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer">account_circle</span>
+<span class="md:hidden material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+</div>
+</nav>
+<!-- Hero / Title Section -->
+<header class="relative pt-32 pb-16 px-8 overflow-hidden">
+<div class="absolute inset-0 grainy-overlay pointer-events-none"></div>
+<div class="max-w-7xl mx-auto text-center relative z-10">
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold text-primary mb-4 tracking-tight">
+                La Générosité comme <span class="italic text-secondary">Adoration</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto font-light leading-relaxed">
+                Soutenir la vision de Vineyard Cameroun, c'est investir dans le Royaume de Dieu et transformer des vies au cœur de nos communautés.
+            </p>
+</div>
+</header>
+<main class="flex-grow max-w-7xl mx-auto px-8 w-full pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Multi-step Donation Form -->
+<div class="lg:col-span-8 space-y-8">
+<section class="bg-surface-container-low rounded-xl p-8 shadow-xl border border-white/20 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-2 h-full bg-primary"></div>
+<form class="space-y-12">
+<!-- Step 1: Amount -->
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-sm">1</span>
+<h2 class="text-2xl font-headline font-bold text-primary italic">Choisir le montant</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<button class="py-4 px-2 rounded-lg border-2 border-outline-variant hover:border-primary hover:bg-primary-fixed text-on-surface font-bold transition-all" type="button">5,000 CFA</button>
+<button class="py-4 px-2 rounded-lg border-2 border-primary bg-primary-container text-on-primary-container font-bold shadow-md transition-all" type="button">10,000 CFA</button>
+<button class="py-4 px-2 rounded-lg border-2 border-outline-variant hover:border-primary hover:bg-primary-fixed text-on-surface font-bold transition-all" type="button">25,000 CFA</button>
+<button class="py-4 px-2 rounded-lg border-2 border-outline-variant hover:border-primary hover:bg-primary-fixed text-on-surface font-bold transition-all" type="button">50,000 CFA</button>
+</div>
+<div class="relative group">
+<input class="w-full bg-surface-container-lowest border-none rounded-lg py-4 px-6 focus:ring-2 focus:ring-primary shadow-sm text-lg font-medium" placeholder="Autre montant (CFA)" type="number"/>
+<span class="absolute right-6 top-1/2 -translate-y-1/2 text-outline font-semibold">CFA</span>
+</div>
+</div>
+<!-- Step 2: Frequency -->
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-sm">2</span>
+<h2 class="text-2xl font-headline font-bold text-primary italic">Fréquence du don</h2>
+</div>
+<div class="flex flex-wrap gap-4">
+<label class="flex-1 min-w-[150px] relative cursor-pointer">
+<input checked="" class="hidden peer" name="frequency" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-outline-variant peer-checked:border-secondary peer-checked:bg-secondary-container text-center font-medium transition-all">Don Unique</div>
+</label>
+<label class="flex-1 min-w-[150px] relative cursor-pointer">
+<input class="hidden peer" name="frequency" type="radio"/>
+<div class="p-4 rounded-lg border-2 border-outline-variant peer-checked:border-secondary peer-checked:bg-secondary-container text-center font-medium transition-all">Mensuel</div>
+</label>
+</div>
+</div>
+<!-- Step 3: Fund -->
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-sm">3</span>
+<h2 class="text-2xl font-headline font-bold text-primary italic">Affectation du don</h2>
+</div>
+<select class="w-full bg-surface-container-lowest border-none rounded-lg py-4 px-6 focus:ring-2 focus:ring-primary shadow-sm appearance-none">
+<option>Dîme et Offrandes Générales</option>
+<option>Projet de Construction (Nouveau Sanctuaire)</option>
+<option>Missions et Aide Communautaire</option>
+<option>Ministère des Jeunes</option>
+</select>
+</div>
+<!-- Step 4: Payment -->
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-sm">4</span>
+<h2 class="text-2xl font-headline font-bold text-primary italic">Méthode de paiement</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="flex items-center justify-between p-4 rounded-lg border-2 border-outline-variant hover:border-secondary transition-all" type="button">
+<span class="flex items-center gap-3 font-semibold"><span class="material-symbols-outlined text-secondary">phone_iphone</span> Mobile Money (MTN/Orange)</span>
+<div class="flex gap-1">
+<div class="w-6 h-4 bg-yellow-400 rounded-sm"></div>
+<div class="w-6 h-4 bg-orange-500 rounded-sm"></div>
+</div>
+</button>
+<button class="flex items-center justify-between p-4 rounded-lg border-2 border-outline-variant hover:border-secondary transition-all" type="button">
+<span class="flex items-center gap-3 font-semibold"><span class="material-symbols-outlined text-secondary">credit_card</span> Carte Bancaire</span>
+<div class="flex gap-1">
+<div class="w-6 h-4 bg-blue-700 rounded-sm"></div>
+<div class="w-6 h-4 bg-red-600 rounded-sm"></div>
+</div>
+</button>
+</div>
+</div>
+<!-- Security Badge & Submit -->
+<div class="pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-2 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-green-600">lock</span>
+                            Transaction 100% sécurisée et cryptée
+                        </div>
+<button class="w-full md:w-auto px-12 py-4 bg-primary text-on-primary rounded-lg font-bold text-lg shadow-xl hover:scale-[1.02] active:scale-95 transition-all" type="submit">
+                            Confirmer mon don
+                        </button>
+</div>
+</form>
+</section>
+</div>
+<!-- Sidebar: Project Tracker & Testimonial -->
+<aside class="lg:col-span-4 space-y-8">
+<!-- Goal Tracker Card -->
+<div class="bg-surface-container-high rounded-xl p-8 shadow-lg space-y-6 relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4">
+<span class="material-symbols-outlined text-secondary-container text-4xl opacity-20 group-hover:opacity-40 transition-opacity" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-primary">Projet : Nouveau Sanctuaire</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Nous bâtissons un espace pour accueillir 500 nouvelles familles à Douala.</p>
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-bold text-primary">
+<span>Objectif : 25,000,000 CFA</span>
+<span>65%</span>
+</div>
+<div class="w-full h-3 bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[65%] rounded-full shadow-[0_0_10px_rgba(117,91,0,0.3)]"></div>
+</div>
+<p class="text-xs text-on-surface-variant italic pt-1 text-right">Collecté : 16,250,000 CFA</p>
+</div>
+<button class="w-full py-3 border-2 border-secondary text-secondary rounded-lg font-bold hover:bg-secondary hover:text-white transition-colors">
+                    Détails du projet
+                </button>
+</div>
+<!-- Testimonial Card -->
+<div class="bg-primary text-on-primary rounded-xl p-8 shadow-xl relative overflow-hidden">
+<div class="absolute -bottom-8 -right-8 opacity-10">
+<span class="material-symbols-outlined text-9xl">format_quote</span>
+</div>
+<div class="relative z-10 space-y-4">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-secondary">
+<img alt="Membre de la communauté" class="w-full h-full object-cover" data-alt="Portrait of a smiling African woman member" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoUt8kDBbpHwEgoe1MdDH8XcjE9wei7fLgR6jvXEMFu9FNlNnlbqnEgqprZVxYLckcGyiuymMrdn0iM44l64cpZXZqWfALltyKKn89ramZIljPO3f0etftWqQ9nawEwKwLQN3PxiQUlGM2KvLw76tvoEjgBVXnZTz10Lj_Rz3PiLhFqV3-A4YWWMmIoLTdgSNmqpLk1tW42gNsZizXMbDUgPJKUs7NzaYAnuI-EfeidQEFcJi9wCRYBsharloKzFzkzgt13fZAhNhA"/>
+</div>
+<p class="italic text-lg font-headline leading-relaxed">
+                        "En donnant à Vineyard, j'ai vu non seulement l'église grandir, mais mon propre cœur s'ouvrir à la paix de Dieu."
+                    </p>
+<div>
+<p class="font-bold text-secondary">Mme. Clarisse Ndumbe</p>
+<p class="text-xs opacity-70">Membre depuis 2018</p>
+</div>
+</div>
+</div>
+<!-- Transparency Link -->
+<div class="p-6 border-2 border-dashed border-outline-variant rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">visibility</span>
+<div class="space-y-1">
+<h4 class="font-bold text-sm text-primary">Transparence Totale</h4>
+<p class="text-xs text-on-surface-variant">Accédez à nos rapports financiers annuels en toute simplicité.</p>
+<a class="text-xs font-bold text-secondary underline" href="#">Voir les rapports</a>
+</div>
+</div>
+</aside>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800 w-full py-12 px-8 mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="font-['Noto_Serif'] italic font-semibold text-[#755B00] text-xl">Vineyard Cameroun</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+                    Une église passionnée par la présence de Dieu et le service des autres.
+                </p>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-4">Navigation</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">Contact Us</a></li>
+<li><a class="text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-4">Générosité</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="underline text-[#755B00] font-bold" href="#">Give Online</a></li>
+<li><a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Projets en cours</a></li>
+<li><a class="text-slate-500 hover:text-slate-900 transition-colors" href="#">Questions fréquentes</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-primary mb-4">Suivez-nous</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors">play_circle</span>
+<span class="material-symbols-outlined text-slate-500 cursor-pointer hover:text-primary transition-colors">share</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm">© 2024 Vineyard Cameroun. To the glory of God.</p>
+</div>
+</footer>
+</body></html>

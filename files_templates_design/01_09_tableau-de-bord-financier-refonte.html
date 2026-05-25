@@ -1,0 +1,399 @@
+<!-- Tableau de Bord Financier (Refonte) -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sermons et Ressources | Vineyard Cameroun</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#f4ebf5",
+              "on-primary-container": "#cda0ff",
+              "inverse-on-surface": "#f6eef7",
+              "primary-fixed-dim": "#dbb8ff",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary-fixed-variant": "#614001",
+              "surface-container-highest": "#e8e0e9",
+              "tertiary-fixed": "#ffddb1",
+              "surface-variant": "#e8e0e9",
+              "primary": "#431076",
+              "surface": "#fff7ff",
+              "on-tertiary-container": "#dbab65",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fff7ff",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#4b4451",
+              "on-secondary-fixed-variant": "#584400",
+              "on-surface": "#1e1a21",
+              "surface-dim": "#dfd7e1",
+              "on-background": "#1e1a21",
+              "surface-tint": "#7548a9",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "primary-fixed": "#efdbff",
+              "tertiary": "#432a00",
+              "outline": "#7c7482",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#291800",
+              "on-secondary-container": "#735a00",
+              "tertiary-fixed-dim": "#f0be76",
+              "inverse-primary": "#dbb8ff",
+              "secondary-fixed-dim": "#ecc246",
+              "secondary": "#755b00",
+              "on-primary-fixed": "#2b0053",
+              "surface-container-low": "#f9f1fa",
+              "error": "#ba1a1a",
+              "on-secondary": "#ffffff",
+              "background": "#fff7ff",
+              "primary-container": "#5b2d8e",
+              "on-primary": "#ffffff",
+              "outline-variant": "#cdc3d2",
+              "surface-container-high": "#eee6ef",
+              "secondary-fixed": "#ffe08e",
+              "secondary-container": "#fed255",
+              "on-error": "#ffffff",
+              "tertiary-container": "#603f00",
+              "error-container": "#ffdad6",
+              "inverse-surface": "#332f36"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.glass-nav {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 247, 255, 0.8)
+    }
+.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDin6wH-r1myn2Lsfu2jWhVerc6BJkdiedpF4lEfKSOicmxpbT8ExjkpYL3bNHgLpLWack9g0NkKIdJLyFT7j4EqgCEGfHMqezNPmc2xR3A-1X7OWp956FZd4rElCeJRE7yV5Rg-ZRmCWnxVMLqCDH3HcKTyT2rv0P8NkySLxWrbxtFQ34Xc5284kLcFZ4gPVf5DjEYesLXB_ydG5fb72FYsfAHoEde1yKAyv67dGHEZRGjm7nWrDsgtC8_WfpMp6iXv70ZlUTM32zW);
+    opacity: 0.03;
+    pointer-events: none
+    }</style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<div class="fixed inset-0 grain-overlay z-[60]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 py-4 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md shadow-sm z-50 no-line tonal-shift bg-zinc-50 dark:bg-zinc-900">
+<div class="flex items-center gap-8">
+<h1 class="text-2xl font-bold font-serif text-purple-900 dark:text-purple-300 italic">Vineyard Cameroun</h1>
+<nav class="hidden md:flex gap-6 items-center">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 transition-colors font-medium" href="#">Accueil</a>
+<a class="text-amber-600 dark:text-amber-500 font-semibold border-b-2 border-amber-500 py-1" href="#">Sermons</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 transition-colors font-medium" href="#">Musique</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 transition-colors font-medium" href="#">Ministères</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container border-none rounded-full text-sm w-64 focus:ring-2 focus:ring-primary/20" placeholder="Prédicateur, thème, livre..." type="text"/>
+</div>
+<button class="p-2 rounded-full hover:bg-zinc-100/50 transition-colors">
+<span class="material-symbols-outlined text-zinc-600" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-zinc-100/50 transition-colors">
+<span class="material-symbols-outlined text-zinc-600" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-8 max-w-7xl mx-auto">
+<!-- Hero Section: Featured Bible Study -->
+<section class="mb-16">
+<div class="relative overflow-hidden rounded-2xl bg-primary min-h-[400px] flex flex-col md:flex-row shadow-2xl">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="Open bible on a rustic wooden table with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxoplMuG8lLZvb_naY9zWIRKTXNAAOBu1GTwAA5WwGDWNHWOA8-ln-PPdsADKQT1UfGkOt7z89jfNpmQH0ywYpkzTBYI0ZPnnQre-3a-QA7VZFBXAbsysRsIZ7UAZ9KGzTVfWmm5KPXXgiU3fucJPc0_nwBDLGW88hqlhMeLiSbOKVGk9MrCBoXh7V_K2ATT6W1eMoT5MbaJ-orhNNnleDi3yHtCI9N9YvJ0MU5_Lv8qTdgmz6sF1IMc2CM8sHnysWBY-Jrbpzyx0J"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 p-8 md:p-16 flex-1 flex flex-col justify-center items-start gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold tracking-wider uppercase">
+<span class="material-symbols-outlined text-sm" data-icon="auto_stories">auto_stories</span>
+                        Dernière Étude Biblique
+                    </div>
+<h2 class="font-headline text-4xl md:text-6xl text-white font-extrabold leading-tight">
+                        La Théologie de <br/><i class="italic text-secondary-fixed">l'Hospitalité Radicale</i>
+</h2>
+<p class="text-white/80 text-lg max-w-xl font-light leading-relaxed">
+                        Plongez dans l'étude approfondie de l'Évangile selon Luc et découvrez comment accueillir le Royaume de Dieu au cœur de nos communautés camerounaises.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="bg-white text-primary px-8 py-3 rounded-lg font-bold hover:bg-surface-container transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="play_circle">play_circle</span>
+                            Écouter l'étude
+                        </button>
+<button class="bg-primary-container/40 border border-white/20 text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-container/60 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+                            Notes de sermon (PDF)
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Search & Filter Bar -->
+<section class="mb-12 sticky top-20 z-40">
+<div class="bg-surface/90 backdrop-blur-md p-4 rounded-xl shadow-lg border border-surface-container-highest flex flex-col md:flex-row gap-4 items-center">
+<div class="flex-1 w-full relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white rounded-lg border-none ring-1 ring-outline-variant focus:ring-2 focus:ring-primary shadow-sm text-on-surface" placeholder="Rechercher par thème, verset ou orateur..." type="text"/>
+</div>
+<div class="flex gap-2 w-full md:w-auto overflow-x-auto pb-2 md:pb-0">
+<select class="bg-surface-container-low border-none rounded-lg text-sm font-medium px-4 py-3 ring-1 ring-outline-variant focus:ring-primary">
+<option>Série</option>
+<option>Fondations</option>
+<option>Le Royaume</option>
+</select>
+<select class="bg-surface-container-low border-none rounded-lg text-sm font-medium px-4 py-3 ring-1 ring-outline-variant focus:ring-primary">
+<option>Thème</option>
+<option>Foi</option>
+<option>Guérison</option>
+<option>Leadership</option>
+</select>
+<select class="bg-surface-container-low border-none rounded-lg text-sm font-medium px-4 py-3 ring-1 ring-outline-variant focus:ring-primary">
+<option>Année</option>
+<option>2024</option>
+<option>2023</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Sermon Library: Bento Grid -->
+<section class="mb-16">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="font-headline text-3xl font-bold text-primary">Bibliothèque de Sermons</h3>
+<p class="text-outline">Explorez nos ressources spirituelles pour votre croissance.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-primary-container hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-primary-container hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="list">list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Sermon Card 1 -->
+<div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow border border-surface-container-highest">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant African landscape at sunset with silhouettes of trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCu40183Sx3raIJveQO-PzIb17JQ6t-jd2fk08oLkI-EgEXEmVUlizQZhZgAzPaGJ_c5lBb6SMlgT2x4-qlZQv00puF1eGsxXqfDeMXUH6JDHfPRR-_7vEZy0exweoNEdE2NLfqUXyYKG1t4yEzjtBtRdwjzzvKAUsZIF7F0eUXTvSabdgvHi5hnjpZOizsd0rM2EOlhD4-bFeikGzEWSTH2iV_ejKXstPpoUpUJjX_gtQM7oY4TH8BmfS9V4NGsglqUcYLYtrHk9tz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-2 py-1 bg-white/20 backdrop-blur-md rounded text-[10px] text-white font-bold uppercase tracking-widest">Série: Identité</span>
+</div>
+<button class="absolute inset-0 m-auto w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container opacity-0 group-hover:opacity-100 transition-opacity translate-y-4 group-hover:translate-y-0 duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-xs text-outline mb-2 font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            12 Mai 2024
+                            <span class="mx-1 text-surface-container-highest">•</span>
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                            42 min
+                        </div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">Bâtir sur le Roc : La Foi au Quotidien</h4>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling male speaker" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR5o_VWIQyYSPh9D4G_Ps2r1UiKtEQ7HHMZKFKyCSp493RkbxgSEebZysaM_a0nhPyNuYAAv__71TXc8z71ns6BIHmlDXDqxcsYn_1qlxyHFavpIwUJGwrWJwc-hyDCtKVuPB_YODB716h6CIpNsRC2Ob5916DFxI8-ZT9yWa_XkEArUDgl7-YY2IRQfsLfagSF38BAv9PcqPsubuOUSZcNADTXBE8T2GTyolJLnipIqkyGUokgfPIkcC4Ud_YtFNRtbEJ9nbIYEGM"/>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Pasteur Jean-Paul</span>
+</div>
+<button class="text-primary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Sermon Card 2 -->
+<div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow border border-surface-container-highest">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Crowd of diverse people looking upwards in a bright space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCHqHY7NipT5QPDUy93qrfoLgHomL7pz6vGqN5q2dcPbdJM1Qy8GhgO-MUknYaqq3bEUNJHSM_QQ7dCEuTApO_clrHBimnSfYJ8aZBciB2yh49KF0xHPS77I1gLsLIcRX5o2s6ocEjyuMy9Qsj_4zJBz30bFLEqbX_73G8U1PpDFs2QKTHKjTxlR5W-r6n7xcvGmCiRN4tVInYpYxiDUNJPHQBhbADPpiPP_eLbLF9p61fZaB9sRJd4I631O8GBXZ_OtPOXAaqRPsz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-2 py-1 bg-white/20 backdrop-blur-md rounded text-[10px] text-white font-bold uppercase tracking-widest">Série: Le Royaume</span>
+</div>
+<button class="absolute inset-0 m-auto w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container opacity-0 group-hover:opacity-100 transition-opacity translate-y-4 group-hover:translate-y-0 duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-xs text-outline mb-2 font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            05 Mai 2024
+                            <span class="mx-1 text-surface-container-highest">•</span>
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                            38 min
+                        </div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">Le Cœur du Père : Une Parabole pour Aujourd'hui</h4>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a female speaker in professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyk_HOsUXGOcz0tm_fm3Q9uYg1dgpKUghYgQIak2xmbQuxlxfO7UkuJmgjWY9LMtxi6iIfzxR3HJWLW5L4RvdjBAxofNPt0KqgdX69IIvLFwYPIOJg1VkTuxG8Eamu4DkXGmTOO2DCY4O94cIC1mLNJe04fy9jIXAgXRgnQAmfoPxod5sGbofXnpiQNXH4rKQ1aG5RM5JC3VRenBZNNwott8HgTsfFkrnr1LXTmm7gknMDKFt0LrvXEGlDNVZvdgexrFN9FB1pvo7o"/>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Pasteur Marie N.</span>
+</div>
+<button class="text-primary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Sermon Card 3 -->
+<div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow border border-surface-container-highest">
+<div class="relative aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Sparkling lights in a warm dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB-K9Wl5czb1dCRDSDrWZXoisXhim_fVDAe2WRAh4jCTh5Fiflpf7eSQvFGgEzhK5iBKyUeFHtHJVW5X7bQLqUikq3NBgs8uvImeO2DOEnFudfQolfhPmM1BLtmO_uoFA_bnaloSa2NEoBOhk3ukgnBlu1ZVSJm243HWQX6O46zTrR-im2IP58z9uRIJzpH_VlLK3nMVQgFEnmGrtlSrUrhTGdbM07-zB4i59KbbSuejg_PCd1Nh83QnUxtpqeWDGSq3yNO0ufISY4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="px-2 py-1 bg-white/20 backdrop-blur-md rounded text-[10px] text-white font-bold uppercase tracking-widest">Série: Saint Esprit</span>
+</div>
+<button class="absolute inset-0 m-auto w-14 h-14 bg-secondary-container rounded-full flex items-center justify-center text-on-secondary-container opacity-0 group-hover:opacity-100 transition-opacity translate-y-4 group-hover:translate-y-0 duration-300">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="p-6">
+<div class="flex items-center gap-2 text-xs text-outline mb-2 font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_today">calendar_today</span>
+                            28 Avr 2024
+                            <span class="mx-1 text-surface-container-highest">•</span>
+<span class="material-symbols-outlined text-sm" data-icon="schedule">schedule</span>
+                            51 min
+                        </div>
+<h4 class="font-headline text-xl font-bold text-on-surface mb-3 group-hover:text-primary transition-colors">Vivre par l'Esprit au Cameroun</h4>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of an older male speaker" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl3swGZCh8zpuXULauPnZR-hEkFFQ8TDswJ0Ji2wGjuhBRVpm11oMy8aRxO1jjnC3fJiOAVx8MsxCVkKAe1gXP7uv_hfdmrZ0DnXYpKP02ApEAiKJa6HGpho3eHjgkOHMhlBG3bMQPKN4mgN7HemlcCB0nCgJLFfSt5SFpAMM4oJjauUfkUy_YQqBLimeHX4xpcZbt30FnaYu9astBrSFth_yaRrdbpRgaCXgSaa3QGZ9oGp8xA_xBbzVDM04hT260ZmK-sodcACVc"/>
+</div>
+<span class="text-sm font-medium text-on-surface-variant">Dr. Samuel E.</span>
+</div>
+<button class="text-primary hover:text-secondary transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="px-8 py-3 bg-surface-container-high text-primary font-bold rounded-lg hover:bg-primary-fixed transition-colors">
+                    Charger plus de sermons
+                </button>
+</div>
+</section>
+<!-- Podcasts & External Links -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center bg-surface-container-low rounded-3xl p-8 md:p-12">
+<div>
+<h3 class="font-headline text-3xl font-bold text-primary mb-4">Écoutez partout</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                    Emportez la parole de Dieu partout avec vous. Nos sermons sont disponibles sur toutes vos plateformes de streaming préférées.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="flex items-center gap-3 px-6 py-3 bg-black text-white rounded-full hover:scale-105 transition-transform" href="#">
+<svg class="w-6 h-6 fill-white" viewbox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.49 17.31c-.22.36-.67.47-1.03.25-2.81-1.72-6.34-2.11-10.51-1.16-.41.1-.82-.16-.92-.57-.1-.41.16-.82.57-.92 4.56-1.04 8.48-.6 11.62 1.32.36.22.47.67.27 1.08zm1.46-3.26c-.28.45-.87.59-1.32.31-3.21-1.97-8.11-2.54-11.91-1.39-.51.15-1.05-.14-1.2-.65-.15-.51.14-1.05.65-1.2 4.35-1.32 9.77-.67 13.47 1.6.45.28.6.87.31 1.33zm.13-3.41c-3.85-2.29-10.2-2.5-13.91-1.37-.59.18-1.22-.16-1.4-.75-.18-.59.16-1.22.75-1.4 4.26-1.29 11.28-1.04 15.72 1.59.53.31.71 1 .4 1.53-.31.53-1 .71-1.56.4z"></path></svg>
+<span class="font-semibold">Spotify</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 bg-white border border-outline-variant text-on-surface rounded-full hover:scale-105 transition-transform" href="#">
+<svg class="w-6 h-6" viewbox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.148 13.52c-.156.248-.488.324-.736.168-2.148-1.316-4.852-1.612-8.036-.884-.284.064-.564-.112-.628-.396-.064-.284.112-.564.396-.628 3.488-.796 6.484-.46 8.836.972.248.156.324.488.168.736zm1.116-2.552c-.196.316-.604.412-.92.216-2.456-1.508-6.204-1.948-9.1-1.068-.352.108-.724-.092-.832-.444-.108-.352.092-.724.444-.832 3.332-1.012 7.472-.512 10.3 1.22.316.184.412.604.208.908zm.108-2.672c-2.94-1.748-7.784-1.908-10.612-1.048-.452.136-.932-.124-1.068-.576-.136-.452.124-.932.576-1.068 3.256-.988 8.6-0.796 11.984 1.212.408.244.544.764.3 1.172-.244.408-.764.544-1.18.308z"></path></svg>
+<span class="font-semibold">Apple Podcasts</span>
+</a>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-12 -right-12 w-48 h-48 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative bg-white p-6 rounded-2xl shadow-xl flex items-center gap-6">
+<div class="w-24 h-24 rounded-lg bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Vintage microphone in a broadcast studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4WLkfPnx0OWPmrNHUQTSM2m9WS53I7j8Q-xXbTqP2K9oaWhxpNziTdrAY6Q_y0ui97CX8NwAJUAOKaUwvlfTbdYa1YI9d9FfhjMnEopfYKdZoggtHdR1U_eWVON-oMRKIZq3IVfmH1w7FuZNrHox6HI3SsYDPCZG3ODMft3CV6OQv1lh_gNedEY-DKtWogBdlgBtiBrc2oIf-vm-Gr4FpZ9Vm_bCAG3EJs4uD_aF3u5QhLPjAtvqKBWQm-bDWqqRb5O0DekgYVytm"/>
+</div>
+<div class="flex-1">
+<div class="h-1 bg-surface-container-highest rounded-full w-full mb-3">
+<div class="h-1 bg-primary rounded-full w-2/3"></div>
+</div>
+<div class="flex justify-between text-[10px] font-mono text-outline mb-4">
+<span>12:45</span>
+<span>42:00</span>
+</div>
+<div class="flex items-center justify-center gap-6">
+<span class="material-symbols-outlined text-outline cursor-pointer" data-icon="replay_10">replay_10</span>
+<div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white cursor-pointer hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<span class="material-symbols-outlined text-outline cursor-pointer" data-icon="forward_30">forward_30</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full md:hidden flex justify-around items-center py-3 z-50 bg-white/90 dark:bg-zinc-950/90 backdrop-blur-lg shadow-2xl rounded-t-2xl border-t border-zinc-100 dark:border-zinc-800">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-medium font-sans">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-600 dark:text-amber-500" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="text-[10px] font-medium font-sans">Sermons</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="music_note">music_note</span>
+<span class="text-[10px] font-medium font-sans">Musique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="church">church</span>
+<span class="text-[10px] font-medium font-sans">Ministères</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[10px] font-medium font-sans">Carte</span>
+</a>
+</nav>
+<!-- FAB (Suppressed on this page as per guidelines - task focus) -->
+<footer class="bg-primary text-white py-16 px-6 md:px-8 border-t border-white/5">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2">
+<h2 class="font-headline text-3xl font-bold italic mb-6">Vineyard Cameroun</h2>
+<p class="text-white/60 max-w-sm mb-8">Un lieu pour appartenir, croire et devenir. Rejoignez notre communauté pour découvrir la profondeur du Royaume de Dieu.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors" href="#"><span class="material-symbols-outlined text-lg">share</span></a>
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary transition-colors" href="#"><span class="material-symbols-outlined text-lg">mail</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-secondary-fixed mb-6 uppercase text-xs tracking-widest">Ressources</h4>
+<ul class="space-y-4 text-white/70">
+<li><a class="hover:text-white transition-colors" href="#">Sermons récents</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Études Bibliques</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Podcasts</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Vidéos</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-secondary-fixed mb-6 uppercase text-xs tracking-widest">Contact</h4>
+<p class="text-white/70 mb-4">Yaoundé, Cameroun</p>
+<p class="text-white/70">info@vineyardcameroun.cm</p>
+<button class="mt-8 px-6 py-2 bg-secondary-container text-on-secondary-container rounded-lg font-bold text-sm">Faire un Don</button>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/10 text-center text-white/40 text-xs">
+            © 2024 Vineyard Cameroun. Tous droits réservés.
+        </div>
+</footer>
+</body></html>

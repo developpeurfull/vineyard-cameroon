@@ -1,0 +1,323 @@
+<!-- Projets & Prémices - Finances -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-fixed-variant": "#614001",
+              "surface-tint": "#7548a9",
+              "surface-container-highest": "#e8e0e9",
+              "on-secondary-fixed-variant": "#584400",
+              "surface-variant": "#e8e0e9",
+              "on-primary-fixed": "#2b0053",
+              "inverse-primary": "#dbb8ff",
+              "on-primary-container": "#cda0ff",
+              "primary-container": "#5b2d8e",
+              "secondary-container": "#fed255",
+              "primary": "#431076",
+              "on-background": "#1e1a21",
+              "surface-container": "#f4ebf5",
+              "on-surface": "#1e1a21",
+              "inverse-surface": "#332f36",
+              "surface-container-lowest": "#ffffff",
+              "surface": "#fff7ff",
+              "surface-container-high": "#eee6ef",
+              "tertiary-container": "#603f00",
+              "surface-container-low": "#f9f1fa",
+              "inverse-on-surface": "#f6eef7",
+              "secondary-fixed": "#ffe08e",
+              "surface-bright": "#fff7ff",
+              "error": "#ba1a1a",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "surface-dim": "#dfd7e1",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#dbab65",
+              "on-surface-variant": "#4b4451",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#f0be76",
+              "primary-fixed-dim": "#dbb8ff",
+              "tertiary": "#432a00",
+              "outline": "#7c7482",
+              "on-secondary-container": "#735a00",
+              "tertiary-fixed": "#ffddb1",
+              "secondary-fixed-dim": "#ecc246",
+              "primary-fixed": "#efdbff",
+              "on-secondary-fixed": "#241a00",
+              "secondary": "#755b00",
+              "outline-variant": "#cdc3d2",
+              "on-tertiary-fixed": "#291800",
+              "on-error": "#ffffff",
+              "background": "#fff7ff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.glass-nav {
+    backdrop-filter: blur(12px);
+    background-color: rgba(255, 247, 255, 0.8)
+    }
+.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDnVGBH6TL3nD44_08nLBt1UdHGk2ad7Op4uysGvQnEtp3ug5GmSIg91m7Kxu6Tf6fafHyXpijsmaITV7C1AmhBRzj7ZO-uf7iZ9esRqh6NkLxMlG94J8rffM9Kh8i6oDSplZjt32aEmlJl9rOBWFkANnyv72aIuFLQqR3wgZwQnUpRzRFEz1CIus66AM1UtjyGdtVHF1O9pJEc-JtAn2Z_lDT8PaZZ2Y-5r8-lPml3DumH4clqZVWf-o77TrlHGBqJrIiQ-Ox_16YA);
+    opacity: 0.03;
+    pointer-events: none
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md docked full-width top-0 sticky z-50 shadow-sm dark:shadow-none bg-zinc-50 dark:bg-zinc-900/50">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold font-serif text-purple-900 dark:text-purple-100">Vineyard Cameroun</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 transition-colors font-serif italic text-lg tracking-tight" href="#">Accueil</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 transition-colors font-serif italic text-lg tracking-tight" href="#">Blog</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 transition-colors font-serif italic text-lg tracking-tight" href="#">Médias</a>
+<a class="text-amber-700 dark:text-amber-500 font-bold border-b-2 border-amber-600 font-serif italic text-lg tracking-tight" href="#">Dons</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-purple-900 dark:text-purple-400 p-2 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-lg transition-all cursor-pointer">account_circle</span>
+<span class="material-symbols-outlined text-purple-900 dark:text-purple-400 p-2 hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 rounded-lg transition-all cursor-pointer">admin_panel_settings</span>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label font-bold active:scale-95 duration-150 ease-in-out">Espace Membre</button>
+</div>
+</div>
+</nav>
+<main class="relative min-h-screen">
+<div class="absolute inset-0 grain-overlay z-0"></div>
+<!-- Hero Section -->
+<section class="relative pt-20 pb-32 px-6 overflow-hidden">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<h1 class="text-display font-headline font-extrabold text-primary mb-6 leading-tight">
+                        Honorer Dieu par nos <span class="italic text-secondary">Prémices</span>
+</h1>
+<p class="text-body-large text-on-surface-variant font-light mb-8 max-w-xl">
+                        Une expression de gratitude pour les premières récoltes de nos vies, soutenant l'expansion du Royaume et la construction de nos sanctuaires communautaires au Cameroun.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl transition-all" href="#projets">Voir les Campagnes</a>
+<a class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-bold hover:bg-primary-container transition-all" href="#formulaire">Faire un Don</a>
+</div>
+</div>
+<div class="relative">
+<div class="rounded-2xl overflow-hidden shadow-2xl rotate-3 translate-x-4">
+<img class="w-full h-[500px] object-cover" data-alt="Modern minimalist church architecture with soft sunlight streaming through high windows onto wooden pews and stone floor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBydhjF8kHujoTqYQRhhQLuIS1ftotoxYwDm5xqcCSOak8D5kciJFGtqMVc1hf_ype_9qwPUoBPs-SSWtffUgQ4_DBUobojjfKmq4GzsmyCN6kaizbkcFNwZgqwsRffNLeyfwIQIGMklzZ2WyNXVVEc-hsqHKJRceZX0D7v3R7aRcDdg-NZCjIBunR-BPQcuISSWZMSUaCrCp_g4rOKT4rFspggRcblBvo4WxpUI0it2PXqPMuZUTFFnT7H186CBp84Nd3WgtvvZ6xf"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 rounded-2xl overflow-hidden shadow-xl -rotate-6 border-8 border-white hidden md:block">
+<img class="w-full h-full object-cover" data-alt="Close-up of diverse hands joined together in a circle, symbolizing community support and unity in a warm lit setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwBH29TvOdHao5WjvvIVKHxmaHbQ7SoyHC9XMQIESNg4KPMrqlb7AGbeQwc2Nb2M_XcRzCx6b2PuchFYyK9Rmne0d9cTm2RIbnoEkB-rrHw1NENkC2cOkEJa1-5FN-Eg_jzyc6DemXI4NBjvSfjfQ0aDRxvLuCmPuuAsGcIMPshjdFe4aVYeUOLqPgBFXqZOz84yTzRlm3NNdpfdxhi5-ofvnUqKrPgkBG8g4FkhIbClOLBrAqwk6mJQOGDLFOt3kKDKs0yI_hoeGR"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Campaigns / Projects Section (Bento Grid) -->
+<section class="py-24 bg-surface-container-low px-6" id="projets">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-headline-1 font-headline font-bold text-on-surface mb-4">Campagnes de Construction</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Chaque pierre posée est un témoignage de notre foi collective. Suivez l'avancée de nos projets stratégiques.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-6 md:grid-rows-2 gap-6 h-auto md:h-[800px]">
+<!-- Main Project -->
+<div class="md:col-span-4 md:row-span-2 bg-surface-container-lowest rounded-2xl p-8 shadow-lg flex flex-col justify-between border border-outline-variant/30">
+<div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4 inline-block">Projet Phare</span>
+<h3 class="text-headline-2 font-headline font-bold text-primary mb-4">Sanctuaire Central de Douala</h3>
+<p class="text-on-surface-variant mb-8 font-light italic">"Un lieu de refuge, de prière et d'équipement pour la nation."</p>
+<div class="space-y-6">
+<div class="bg-surface-container rounded-xl p-6">
+<div class="flex justify-between items-end mb-2">
+<span class="text-label font-semibold text-on-surface">Progression du financement</span>
+<span class="text-primary font-bold">68%</span>
+</div>
+<div class="w-full h-4 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[68%] rounded-full shadow-[0_0_10px_rgba(67,16,118,0.3)]"></div>
+</div>
+<div class="flex justify-between mt-2 text-xs text-on-surface-variant">
+<span>42 500 000 FCFA récoltés</span>
+<span>Objectif: 62 500 000 FCFA</span>
+</div>
+</div>
+<img class="w-full h-64 object-cover rounded-xl mt-4" data-alt="Architectural rendering of a modern church building with glass facades and warm wooden interiors at twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR4a1YbN9HvRAoTTxDrLkjarrIUTxCCmgP55Q5bhGjq1W56DhPGR_rlK3sn-jQWvXu9EGkFy6tCNgx8aPZKj30qCq-65Z_XlVGFe9oD9n5_PH4z9pi1-LmfaPqiVaz172C5sF-oyI2MUILRUrT-aQRQ7JECwAegDeSdu8sXE6B0Yk5h6vI1k6YGMiWsjBNP56Z4phs_jn2YXFP-t8CUluPi4sCQ0Ka8mUCERna69pp3S8W0nX9FgOUcJR0OilakPkC9crkXiy3C-49"/>
+</div>
+</div>
+<div class="mt-8 flex gap-4">
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">payments</span> Soutenir ce projet
+                            </button>
+</div>
+</div>
+<!-- Mission Card -->
+<div class="md:col-span-2 md:row-span-1 bg-primary text-on-primary rounded-2xl p-6 shadow-lg flex flex-col justify-center items-center text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<img class="w-full h-full object-cover" data-alt="Abstract golden texture resembling flowing light or fabric, high contrast elegant background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAdEfdBhiI_ywRvFFUCBwhtUITeqIvcOWyAvc3ImaN2OGJ_OB2-dF89DucKNbBruLZhIE-UdnKRmH2KKyStpDr9YuESY2dxgLLzv_TsbsnVNCDv3TcSuSKcPJNEAXgy88qUnQeNKnnlmNqKvSLiYTanBO9sNLdfGLsR34Nr0KTPH3vVLQwqpltLzxECiQyU8hQ9bf8eqWTcGjd4BpxFdzQtglvBGLN1MCp30rxh7XS3K3VZZz3aKQuetwvxesetq3OxwoI0ePeMzGr"/>
+</div>
+<span class="material-symbols-outlined text-5xl mb-4 text-secondary-fixed">volunteer_activism</span>
+<h4 class="text-xl font-headline font-bold mb-2">Missions Nord-Cameroun</h4>
+<p class="text-sm opacity-80 mb-4">Évangélisation et aide humanitaire dans les zones reculées.</p>
+<div class="w-full bg-on-primary/20 h-2 rounded-full mb-2">
+<div class="bg-secondary-container h-full w-[45%] rounded-full"></div>
+</div>
+<span class="text-xs font-bold">Objectif : 5 000 000 FCFA</span>
+</div>
+<!-- Testimonial Card -->
+<div class="md:col-span-2 md:row-span-1 bg-secondary-container text-on-secondary-container rounded-2xl p-6 shadow-lg flex flex-col justify-between">
+<span class="material-symbols-outlined text-4xl opacity-40">format_quote</span>
+<p class="text-on-secondary-container font-serif italic text-lg leading-relaxed mb-4">
+                            "Depuis que j'ai commencé à donner mes prémices, j'ai vu une provision surnaturelle dans mes activités commerciales. C'est plus qu'un don, c'est une connexion."
+                        </p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-on-secondary-container/20 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling mature African man in a business suit, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2xulmbUtToNA7BwPrFr0S9ROMNBoUncz7vKH4_OhXJCZMWB-ZFzcds9oKTuJRz0zkMo7gZAzpPn4i9_0EB1aKM7wJE3m6ImBS3jv1NniFCkHNYUxarPu8hX3jaHyMlF_sEzyQnGnXzzOTe9qz2llDHZx75Z8N4MyJTJ2acy0M35bSwZ4ov6NVm4IPaHmDENrzBHZVaqMMChx2Jcg44N2d6a2G4jOSIaCSlDnx_16_RLNqBLgBUV5gmVqyYifagwhL4RNFGNMxCLqH"/>
+</div>
+<div>
+<p class="text-sm font-bold">Jean-Pierre M.</p>
+<p class="text-xs opacity-70">Entrepreneur, Cellule Akwa</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Transparency & Impact -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<div class="grid grid-cols-2 gap-6">
+<div class="bg-surface-container-high p-8 rounded-2xl text-center">
+<span class="text-3xl font-headline font-bold text-primary block mb-2">92%</span>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Fonds Directs</p>
+<p class="text-xs mt-2 opacity-60">Alloués directement aux projets de terrain.</p>
+</div>
+<div class="bg-surface-container-high p-8 rounded-2xl text-center">
+<span class="text-3xl font-headline font-bold text-primary block mb-2">100%</span>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Transparence</p>
+<p class="text-xs mt-2 opacity-60">Audits trimestriels accessibles aux membres.</p>
+</div>
+<div class="bg-surface-container-high p-8 rounded-2xl text-center">
+<span class="text-3xl font-headline font-bold text-primary block mb-2">15+</span>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Communautés</p>
+<p class="text-xs mt-2 opacity-60">Soutenues par le fond des prémices.</p>
+</div>
+<div class="bg-surface-container-high p-8 rounded-2xl text-center">
+<span class="text-3xl font-headline font-bold text-primary block mb-2">Weekly</span>
+<p class="text-xs uppercase tracking-widest font-bold text-on-surface-variant">Reporting</p>
+<p class="text-xs mt-2 opacity-60">Mises à jour lors des cultes de célébration.</p>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-headline-1 font-headline font-bold text-on-surface mb-6">Transparence Totale</h2>
+<p class="text-body-large text-on-surface-variant font-light mb-6">
+                        Nous croyons qu'une gestion intègre est le fondement de la bénédiction. Chaque franc CFA investi dans les *Prémices* est rigoureusement tracé et affecté selon les priorités du conseil de zone.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="font-medium">Rapports financiers mensuels sur l'espace membre</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="font-medium">Comité de surveillance composé de laïcs qualifiés</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="font-medium">Priorité aux projets d'impact social immédiat</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Specific Donation Form -->
+<section class="py-24 bg-primary-container text-on-primary px-6 relative" id="formulaire">
+<div class="max-w-4xl mx-auto bg-surface-container-lowest text-on-surface rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/3 bg-secondary-container p-10 flex flex-col justify-center text-on-secondary-container">
+<h3 class="text-2xl font-headline font-bold mb-4">Mes Prémices</h3>
+<p class="text-sm opacity-80 leading-relaxed mb-6">"Honore l'Éternel avec tes biens, et avec les prémices de tout ton revenu." — Proverbes 3:9</p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 bg-white/30 p-3 rounded-lg">
+<span class="material-symbols-outlined">security</span>
+<span class="text-xs font-bold uppercase">Paiement Sécurisé</span>
+</div>
+<div class="flex items-center gap-3 bg-white/30 p-3 rounded-lg">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="text-xs font-bold uppercase">Reçu Fiscal Généré</span>
+</div>
+</div>
+</div>
+<div class="md:w-2/3 p-10">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-label font-semibold">Nom complet</label>
+<input class="w-full bg-surface-container border-none rounded-lg focus:ring-2 focus:ring-primary p-3" placeholder="Ex: Samuel Eto'o" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-label font-semibold">Téléphone / Mobile Money</label>
+<input class="w-full bg-surface-container border-none rounded-lg focus:ring-2 focus:ring-primary p-3" placeholder="+237 ..." type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label font-semibold">Affectation du Don</label>
+<select class="w-full bg-surface-container border-none rounded-lg focus:ring-2 focus:ring-primary p-3">
+<option>Prémices Générales (Zone 7)</option>
+<option>Construction Sanctuaire Douala</option>
+<option>Missions Nord-Cameroun</option>
+<option>Fond de Solidarité Sociale</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-label font-semibold">Montant (FCFA)</label>
+<div class="grid grid-cols-4 gap-2">
+<button class="bg-surface-container-high py-2 rounded-lg hover:bg-primary-container hover:text-on-primary transition-all font-bold text-sm" type="button">5 000</button>
+<button class="bg-surface-container-high py-2 rounded-lg hover:bg-primary-container hover:text-on-primary transition-all font-bold text-sm" type="button">10 000</button>
+<button class="bg-primary text-on-primary py-2 rounded-lg font-bold text-sm shadow-md" type="button">25 000</button>
+<button class="bg-surface-container-high py-2 rounded-lg hover:bg-primary-container hover:text-on-primary transition-all font-bold text-sm" type="button">Autre</button>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-bold text-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all flex items-center justify-center gap-3" type="submit">
+                            Soutenir l'œuvre <span class="material-symbols-outlined">favorite</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-100 dark:bg-zinc-900 w-full py-12 px-6 mt-auto border-t border-zinc-200 dark:border-zinc-800">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-center gap-8">
+<div class="font-serif text-lg text-zinc-800 dark:text-zinc-200 font-bold">Vineyard Cameroun</div>
+<div class="flex flex-wrap gap-6">
+<a class="font-sans text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-100 opacity-80 hover:opacity-100" href="#">Confidentialité</a>
+<a class="font-sans text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-100 opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-sans text-xs uppercase tracking-widest text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-100 opacity-80 hover:opacity-100" href="#">Mentions Légales</a>
+<a class="font-sans text-xs uppercase tracking-widest text-purple-700 dark:text-purple-300 underline opacity-80 hover:opacity-100" href="#">Donations</a>
+</div>
+<div class="text-zinc-500 dark:text-zinc-400 font-sans text-xs uppercase tracking-widest">
+                © 2024 Vineyard Cameroun. La Liturgie Moderne.
+            </div>
+</div>
+</footer>
+</body></html>

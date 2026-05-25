@@ -1,0 +1,124 @@
+﻿{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "team": "Équipe",
+    "churches": "Nos Églises",
+    "events": "Événements",
+    "live": "En Direct",
+    "sermons": "Sermons",
+    "ministries": "Ministères",
+    "news": "Actualités",
+    "donate": "Faire un don",
+    "contact": "Contact",
+    "login": "Connexion",
+    "register": "S'inscrire",
+    "mySpace": "Mon Espace",
+    "logout": "Déconnexion"
+  },
+  "home": {
+    "hero": {
+      "welcome": "Bienvenue à la Maison",
+      "title": "Sacred Sanctuary",
+      "subtitle": "Une communauté enracinée dans la grâce, s'épanouissant dans l'amour radical et le service au cœur du Cameroun.",
+      "cta_primary": "Nous Rejoindre Dimanche",
+      "cta_secondary": "Nos Ministères"
+    },
+    "dna": {
+      "title": "L'ADN Vineyard",
+      "subtitle": "Notre Essence",
+      "love": {
+        "title": "Amour Radical",
+        "description": "Nous accueillons chacun sans condition, reflétant l'hospitalité divine à travers des relations authentiques."
+      },
+      "growth": {
+        "title": "Croissance Spirituelle",
+        "description": "Cultiver une relation profonde avec Dieu par la prière, l'étude et la pratique quotidienne de la foi."
+      },
+      "impact": {
+        "title": "Impact Global",
+        "description": "Étendre le Royaume de Dieu au-delà de nos murs, en répondant aux besoins de notre nation et du monde."
+      }
+    },
+    "events": {
+      "title": "Rassemblements & Retraites",
+      "subtitle": "Moments de Partage",
+      "viewAll": "Voir tout le calendrier"
+    },
+    "latestMessage": {
+      "title": "Le Message Récent",
+      "subtitle": "Inspiration Hebdomadaire"
+    },
+    "newsletter": {
+      "title": "Restez Connectés",
+      "subtitle": "Recevez nos actualités, événements et encouragements directement dans votre boîte mail.",
+      "placeholder": "Votre adresse email",
+      "subscribe": "S'abonner",
+      "privacy": "Nous respectons votre vie privée. Désabonnement à tout moment."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Connexion",
+      "email": "Adresse email",
+      "password": "Mot de passe",
+      "submit": "Se connecter",
+      "forgotPassword": "Mot de passe oublié ?",
+      "noAccount": "Pas encore de compte ?",
+      "register": "S'inscrire",
+      "orContinueWith": "Ou continuer avec"
+    },
+    "register": {
+      "title": "Créer un compte",
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "email": "Adresse email",
+      "phone": "Téléphone",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "church": "Votre église",
+      "submit": "Créer mon compte",
+      "hasAccount": "Déjà un compte ?",
+      "login": "Se connecter"
+    }
+  },
+  "donations": {
+    "title": "Faire un Don",
+    "subtitle": "Votre générosité soutient la mission de Vineyard Cameroun",
+    "amount": "Montant",
+    "currency": "XAF",
+    "method": "Méthode de paiement",
+    "mtn": "MTN Mobile Money",
+    "orange": "Orange Money",
+    "card": "Carte bancaire",
+    "phone": "Numéro de téléphone",
+    "submit": "Confirmer le don",
+    "anonymous": "Don anonyme",
+    "receipt": "Je souhaite un reçu fiscal"
+  },
+  "footer": {
+    "description": "Une communauté passionnée par la présence de Dieu et l'amour du prochain.",
+    "quickLinks": "Liens rapides",
+    "legal": "Légal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "newsletter": "Newsletter",
+    "copyright": "© 2026 Vineyard Cameroun. Tous droits réservés.",
+    "madeWith": "Fait avec amour au Cameroun"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "readMore": "Lire la suite",
+    "seeAll": "Voir tout",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "noResults": "Aucun résultat trouvé"
+  }
+}

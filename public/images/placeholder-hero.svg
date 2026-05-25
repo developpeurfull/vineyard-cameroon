@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2b0053"/>
+      <stop offset="50%" style="stop-color:#431076"/>
+      <stop offset="100%" style="stop-color:#603f00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="800" cy="350" r="200" fill="#fed255" opacity="0.08"/>
+  <circle cx="400" cy="600" r="300" fill="#5b2d8e" opacity="0.3"/>
+  <circle cx="1200" cy="200" r="250" fill="#755b00" opacity="0.15"/>
+  <text x="800" y="480" font-family="serif" font-size="48" fill="white" opacity="0.15" text-anchor="middle">Vineyard Cameroun</text>
+</svg>

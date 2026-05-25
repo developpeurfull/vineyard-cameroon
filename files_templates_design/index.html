@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vineyard Cameroun — Index des Interfaces</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,700;0,800;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,0&display=swap" rel="stylesheet"/>
+<style>
+  body { font-family: 'Inter', sans-serif; background: #fff7ff; }
+  .headline { font-family: 'Noto Serif', serif; }
+  .card { transition: all 0.2s ease; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(67,16,118,0.15); }
+  .tag-public  { background:#efdbff; color:#431076; }
+  .tag-membre  { background:#fed255; color:#432a00; }
+  .tag-admin   { background:#ffdad6; color:#93000a; }
+  .tag-finance { background:#d4f0e0; color:#0a4a2a; }
+  .tag-don     { background:#e0f0ff; color:#004080; }
+  .material-symbols-outlined { font-family: 'Material Symbols Outlined'; font-variation-settings: 'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24; vertical-align: middle; font-size: 1.1rem; }
+  .section-bar-public  { background: #431076; }
+  .section-bar-membre  { background: #755b00; }
+  .section-bar-finance { background: #0a4a2a; }
+  .section-bar-admin   { background: #93000a; }
+  .section-bar-don     { background: #004080; }
+</style>
+</head>
+<body class="min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-[#431076] text-white px-8 py-10">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-purple-300 text-xs font-semibold mb-2 tracking-widest uppercase">Prototypage UI — Vineyard Cameroun</p>
+      <h1 class="headline text-4xl font-extrabold mb-2">Index des Interfaces</h1>
+      <p class="text-purple-200 text-base">
+        <span class="font-bold text-[#fed255]">23 pages</span> réparties sur 4 espaces ·
+        <span class="text-purple-300">part1.html</span> (10) + <span class="text-purple-300">part2.html</span> (13)
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-8 py-12 space-y-16">
+
+    <!-- ═══════════════════════════════════════════════
+         SECTION 1 : PAGES PUBLIQUES
+    ═══════════════════════════════════════════════ -->
+    <section>
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-1 h-8 rounded-full section-bar-public"></div>
+        <h2 class="headline text-2xl font-bold text-[#431076]">Pages Publiques</h2>
+        <span class="tag-public text-[11px] font-bold px-2.5 py-1 rounded-full">Public · 15 pages</span>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Accueil v1 -->
+        <a href="01_01_accueil-public-vineyard-cameroun-refactor.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Accueil</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Accueil — Version 1</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Hero «&nbsp;Sacred Sanctuary&nbsp;», Our DNA (3 piliers), Gatherings &amp; Retreats, Latest Message</p>
+        </a>
+
+        <!-- Accueil v2 -->
+        <a href="01_02_design-system.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Accueil</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Accueil — Version 2</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Bienvenue à la Maison&nbsp;», Notre Essence — variante design avec événements en vedette</p>
+        </a>
+
+        <!-- Culte en Direct -->
+        <a href="01_03_accueil-public-vineyard-cameroun-refonte.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Live</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Culte en Direct</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Lecteur vidéo live «&nbsp;La Puissance de la Résurrection&nbsp;», chat, notes de prédication</p>
+        </a>
+
+        <!-- Sermons & Ressources -->
+        <a href="01_09_tableau-de-bord-financier-refonte.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Sermons</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Sermons &amp; Ressources</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Bibliothèque de sermons, lecteur audio/vidéo intégré, «&nbsp;Écoutez partout&nbsp;»</p>
+        </a>
+
+        <!-- Détail d'un Sermon -->
+        <a href="02_02_détail-du-sermon-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Sermons</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Détail d'un Sermon</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;La Théologie de l'Hospitalité&nbsp;» — lecteur, transcription, sermons recommandés</p>
+        </a>
+
+        <!-- Nos Ministères -->
+        <a href="01_07_musique-vineyard.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Ministères</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Nos Ministères</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">VYJC Jeunesse, ECODIM, Louange, Intercession, Missions — grille Bento + appel à servir</p>
+        </a>
+
+        <!-- Musique Streaming -->
+        <a href="01_06_tableau-de-bord-membre-vineyard-cameroun-refonte.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Musique</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Musique — Streaming</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Seigneur de Majesté&nbsp;», lecteur audio, dernières sorties, exploration spirituelle</p>
+        </a>
+
+        <!-- Détail Album -->
+        <a href="02_13_détail-de-l-album-musique-vineyard.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Musique</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Détail d'un Album</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Album «&nbsp;Zone 4 : Réveil&nbsp;» — liste des titres, «&nbsp;Le Feu de Ton Esprit&nbsp;»</p>
+        </a>
+
+        <!-- Actualités & Blog -->
+        <a href="02_01_actualités-blog-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Blog</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Actualités &amp; Blog</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Vivre la Foi au Quotidien&nbsp;», grille d'articles Bento, conférences &amp; impact social</p>
+        </a>
+
+        <!-- Calendrier des Événements -->
+        <a href="02_12_calendrier-des-événements.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Événements</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Calendrier des Événements</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Vue calendrier, filtres, prochains événements phares de l'église</p>
+        </a>
+
+        <!-- Trouver une Église -->
+        <a href="01_10_sermons-ressources.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Localisateur</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Trouver une Église</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Vineyard Douala, Yaoundé Central, Kribi — horaires, pasteurs, directions</p>
+        </a>
+
+        <!-- À Propos -->
+        <a href="02_11_à-propos-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Présentation</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">À Propos</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Une Communauté de Lumière&nbsp;», Notre Héritage, Les 4 Piliers de Vineyard</p>
+        </a>
+
+        <!-- Rejoindre -->
+        <a href="02_10_rejoindre-la-communauté.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-purple-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-public text-[11px] font-bold px-2 py-1 rounded-full">Inscription</span>
+            <span class="material-symbols-outlined text-purple-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#431076] text-lg mb-1">Rejoindre la Communauté</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Onboarding — «&nbsp;Rejoignez la famille&nbsp;», Identité &amp; Coordonnées, choix de l'église locale</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SECTION 2 : DON
+    ═══════════════════════════════════════════════ -->
+    <section>
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-1 h-8 rounded-full section-bar-don"></div>
+        <h2 class="headline text-2xl font-bold text-[#004080]">Don en Ligne</h2>
+        <span class="tag-don text-[11px] font-bold px-2.5 py-1 rounded-full">Don · 1 page</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <a href="01_04_culte-en-direct-vineyard-cameroun-refonte.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-blue-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-don text-[11px] font-bold px-2 py-1 rounded-full">Don</span>
+            <span class="material-symbols-outlined text-blue-300">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#004080] text-lg mb-1">Faire un Don</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;La Générosité comme Adoration&nbsp;» — choix du montant, fréquence, modes de paiement</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SECTION 3 : ESPACE MEMBRE
+    ═══════════════════════════════════════════════ -->
+    <section>
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-1 h-8 rounded-full section-bar-membre"></div>
+        <h2 class="headline text-2xl font-bold text-[#755b00]">Espace Membre</h2>
+        <span class="tag-membre text-[11px] font-bold px-2.5 py-1 rounded-full">Membre · 5 pages</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Connexion -->
+        <a href="02_05_connexion-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-yellow-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-membre text-[11px] font-bold px-2 py-1 rounded-full">Auth</span>
+            <span class="material-symbols-outlined text-yellow-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#432a00] text-lg mb-1">Connexion</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Bienvenue dans votre Sanctuaire&nbsp;» — formulaire de login</p>
+        </a>
+
+        <!-- Dashboard Membre -->
+        <a href="01_05_faire-un-don-vineyard-cameroun-refonte.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-yellow-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-membre text-[11px] font-bold px-2 py-1 rounded-full">Dashboard</span>
+            <span class="material-symbols-outlined text-yellow-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#432a00] text-lg mb-1">Dashboard Membre</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Bienvenue chez vous, Jean-Paul&nbsp;» — résumé dons, croissance spirituelle, événements à venir</p>
+        </a>
+
+        <!-- Mon Profil -->
+        <a href="02_06_mon-profil-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-yellow-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-membre text-[11px] font-bold px-2 py-1 rounded-full">Profil</span>
+            <span class="material-symbols-outlined text-yellow-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#432a00] text-lg mb-1">Mon Profil</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Mon Sanctuaire&nbsp;» — Jean-Samuel N'Kodo, ministères rejoints, informations personnelles</p>
+        </a>
+
+        <!-- Cellules de Maison -->
+        <a href="02_04_cellules-de-maison-espace-membre.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-yellow-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-membre text-[11px] font-bold px-2 py-1 rounded-full">Cellules</span>
+            <span class="material-symbols-outlined text-yellow-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#432a00] text-lg mb-1">Cellules de Maison</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Trouver son sanctuaire de proximité — Cellule de Bastos, de Bonapriso...</p>
+        </a>
+
+        <!-- Gestion de ma Cellule -->
+        <a href="02_09_gestion-de-ma-cellule.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-yellow-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-membre text-[11px] font-bold px-2 py-1 rounded-full">Cellules</span>
+            <span class="material-symbols-outlined text-yellow-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#432a00] text-lg mb-1">Gestion de ma Cellule</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Cellule de l'Espoir&nbsp;» — réunion du Vendredi 18 Octobre, gestion des membres</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SECTION 4 : FINANCE
+    ═══════════════════════════════════════════════ -->
+    <section>
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-1 h-8 rounded-full section-bar-finance"></div>
+        <h2 class="headline text-2xl font-bold text-[#0a4a2a]">Finance</h2>
+        <span class="tag-finance text-[11px] font-bold px-2.5 py-1 rounded-full">Finance · 2 pages</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Dashboard Financier -->
+        <a href="01_08_nos-ministères.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-green-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-finance text-[11px] font-bold px-2 py-1 rounded-full">Finance</span>
+            <span class="material-symbols-outlined text-green-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#0a4a2a] text-lg mb-1">Dashboard Financier</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Tableau de bord — 94,5M XAF, Revenus vs Dépenses, Allocation des fonds (graphiques)</p>
+        </a>
+
+        <!-- Projets & Prémices -->
+        <a href="02_07_projets-prémices-finances.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-green-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-finance text-[11px] font-bold px-2 py-1 rounded-full">Finance</span>
+            <span class="material-symbols-outlined text-green-500">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#0a4a2a] text-lg mb-1">Projets &amp; Prémices</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">«&nbsp;Honorer Dieu par nos Prémices&nbsp;» — Campagnes de Construction, Sanctuaire Central</p>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         SECTION 5 : ADMINISTRATION
+    ═══════════════════════════════════════════════ -->
+    <section>
+      <div class="flex items-center gap-3 mb-7">
+        <div class="w-1 h-8 rounded-full section-bar-admin"></div>
+        <h2 class="headline text-2xl font-bold text-[#93000a]">Administration</h2>
+        <span class="tag-admin text-[11px] font-bold px-2.5 py-1 rounded-full">Admin · 2 pages</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <!-- Dashboard Admin -->
+        <a href="02_08_dashboard-admin-vineyard-cameroun.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-red-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-admin text-[11px] font-bold px-2 py-1 rounded-full">Admin</span>
+            <span class="material-symbols-outlined text-red-400">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#93000a] text-lg mb-1">Dashboard Admin</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Tableau de bord global — statistiques membres, publications récentes, activités</p>
+        </a>
+
+        <!-- Gestion des Contenus -->
+        <a href="02_03_administration-des-contenus.html" target="_blank"
+           class="card bg-white rounded-2xl p-6 border border-red-100 block no-underline">
+          <div class="flex items-start justify-between mb-3">
+            <span class="tag-admin text-[11px] font-bold px-2 py-1 rounded-full">Admin</span>
+            <span class="material-symbols-outlined text-red-400">open_in_new</span>
+          </div>
+          <h3 class="font-bold text-[#93000a] text-lg mb-1">Gestion des Contenus</h3>
+          <p class="text-gray-400 text-sm leading-relaxed">Administration des contenus — articles, sermons, événements publiés sur le site</p>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-[#431076] text-purple-300 text-center py-8 text-sm mt-16">
+    <p>Vineyard Cameroun · 23 interfaces · <span class="text-white font-semibold">part1</span> (10 pages) + <span class="text-white font-semibold">part2</span> (13 pages)</p>
+  </footer>
+
+</body>
+</html>

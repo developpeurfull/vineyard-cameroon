@@ -1,0 +1,1 @@
+export default function Page() { return <div className='p-8'><h1 className='font-headline text-3xl font-bold text-primary'>Page</h1></div>; }

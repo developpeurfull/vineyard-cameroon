@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ═══════════════════════════════════════════════════════════
+   SACRED SANCTUARY DESIGN SYSTEM — Vineyard Cameroun
+   Palette complète extraite des prototypes HTML
+   ═══════════════════════════════════════════════════════════ */
+
+@theme inline {
+  /* Fonts — chargées via <link> dans layout.tsx */
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  /* Couleurs design system */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-variant: var(--surface-variant);
+  --color-surface-tint: var(--surface-tint);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-on-background: var(--on-background);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-primary-fixed-dim: var(--primary-fixed-dim);
+  --color-on-primary-fixed: var(--on-primary-fixed);
+  --color-on-primary-fixed-variant: var(--on-primary-fixed-variant);
+  --color-inverse-primary: var(--inverse-primary);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-secondary-fixed: var(--secondary-fixed);
+  --color-secondary-fixed-dim: var(--secondary-fixed-dim);
+  --color-on-secondary-fixed: var(--on-secondary-fixed);
+  --color-on-secondary-fixed-variant: var(--on-secondary-fixed-variant);
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+  --color-tertiary-fixed: var(--tertiary-fixed);
+  --color-tertiary-fixed-dim: var(--tertiary-fixed-dim);
+  --color-on-tertiary-fixed: var(--on-tertiary-fixed);
+  --color-on-tertiary-fixed-variant: var(--on-tertiary-fixed-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+
+  /* shadcn compat */
+  --color-border: var(--outline-variant);
+  --color-input: var(--outline-variant);
+  --color-ring: var(--primary);
+  --color-card: var(--surface-container-lowest);
+  --color-card-foreground: var(--on-surface);
+  --color-popover: var(--surface-container-lowest);
+  --color-popover-foreground: var(--on-surface);
+  --color-muted: var(--surface-container-low);
+  --color-muted-foreground: var(--on-surface-variant);
+  --color-accent: var(--secondary-container);
+  --color-accent-foreground: var(--on-secondary-container);
+  --color-destructive: var(--error);
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+:root {
+  /* ── Palette complète Sacred Sanctuary ─────────────────── */
+  --background:                #fff7ff;
+  --surface:                   #fff7ff;
+  --surface-dim:               #dfd7e1;
+  --surface-bright:            #fff7ff;
+  --surface-container-lowest:  #ffffff;
+  --surface-container-low:     #f9f1fa;
+  --surface-container:         #f4ebf5;
+  --surface-container-high:    #eee6ef;
+  --surface-container-highest: #e8e0e9;
+  --surface-variant:           #e8e0e9;
+  --surface-tint:              #7548a9;
+  --on-background:             #1e1a21;
+  --on-surface:                #1e1a21;
+  --on-surface-variant:        #4b4451;
+  --primary:                   #431076;
+  --on-primary:                #ffffff;
+  --primary-container:         #5b2d8e;
+  --on-primary-container:      #cda0ff;
+  --primary-fixed:             #efdbff;
+  --primary-fixed-dim:         #dbb8ff;
+  --on-primary-fixed:          #2b0053;
+  --on-primary-fixed-variant:  #5c2e8f;
+  --inverse-primary:           #dbb8ff;
+  --secondary:                 #755b00;
+  --on-secondary:              #ffffff;
+  --secondary-container:       #fed255;
+  --on-secondary-container:    #735a00;
+  --secondary-fixed:           #ffe08e;
+  --secondary-fixed-dim:       #ecc246;
+  --on-secondary-fixed:        #241a00;
+  --on-secondary-fixed-variant:#584400;
+  --tertiary:                  #432a00;
+  --on-tertiary:               #ffffff;
+  --tertiary-container:        #603f00;
+  --on-tertiary-container:     #dbab65;
+  --tertiary-fixed:            #ffddb1;
+  --tertiary-fixed-dim:        #f0be76;
+  --on-tertiary-fixed:         #291800;
+  --on-tertiary-fixed-variant: #614001;
+  --outline:                   #7c7482;
+  --outline-variant:           #cdc3d2;
+  --error:                     #ba1a1a;
+  --on-error:                  #ffffff;
+  --error-container:           #ffdad6;
+  --on-error-container:        #93000a;
+  --inverse-surface:           #332f36;
+  --inverse-on-surface:        #f6eef7;
+  --radius: 0.5rem;
+}
+
+/* ═══════════════════════════════════════════════════════════
+   BASE
+   ═══════════════════════════════════════════════════════════ */
+@layer base {
+  * { @apply border-border; }
+
+  body {
+    background-color: var(--background);
+    color: var(--on-surface);
+    font-family: var(--font-body);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════
+   UTILITIES SACRED SANCTUARY
+   ═══════════════════════════════════════════════════════════ */
+@layer utilities {
+  /* Glassmorphism nav — règle "Glass & Gradient" */
+  .glass-nav {
+    background: rgba(255, 247, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  /* Grain overlay 3% — texture papier sur les héros */
+  .noise-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    z-index: 1;
+  }
+
+  .font-headline { font-family: var(--font-headline); }
+  .font-body     { font-family: var(--font-body); }
+  .font-label    { font-family: var(--font-label); }
+}

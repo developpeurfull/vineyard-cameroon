@@ -1,0 +1,222 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.wrap { padding: 0 0 24px; font-family: var(--font-sans); }
+.zone { margin-bottom: 20px; border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden; }
+.zone-header { padding: 12px 16px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; user-select: none; }
+.zone-header:hover { opacity: 0.85; }
+.zone-title { font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+.zone-meta { font-size: 12px; color: var(--color-text-secondary); display: flex; align-items: center; gap: 10px; }
+.badge { padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 500; }
+.chevron { font-size: 12px; color: var(--color-text-tertiary); transition: transform 0.2s; }
+.zone-body { display: none; border-top: 1px solid var(--color-border-tertiary); }
+.zone-body.open { display: block; }
+.pages-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.page-item { padding: 10px 16px; border-bottom: 1px solid var(--color-border-tertiary); border-right: 1px solid var(--color-border-tertiary); }
+.page-item:nth-child(even) { border-right: none; }
+.page-item:nth-last-child(-n+2) { border-bottom: none; }
+.page-item:nth-last-child(1):nth-child(odd) { border-bottom: none; grid-column: span 2; }
+.page-name { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 2px; }
+.page-route { font-size: 11px; color: var(--color-text-tertiary); font-family: var(--font-mono); margin-bottom: 3px; }
+.page-desc { font-size: 11px; color: var(--color-text-secondary); line-height: 1.5; }
+.tag { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 10px; margin-right: 4px; margin-top: 3px; font-weight: 500; }
+.summary-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+.summary-card { background: var(--color-background-secondary); border: 1px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 12px 14px; text-align: center; }
+.summary-num { font-size: 28px; font-weight: 500; color: var(--color-text-primary); }
+.summary-label { font-size: 11px; color: var(--color-text-secondary); margin-top: 2px; }
+</style>
+
+<div class="wrap">
+<div class="summary-bar">
+  <div class="summary-card"><div class="summary-num">58</div><div class="summary-label">pages au total</div></div>
+  <div class="summary-card"><div class="summary-num">7</div><div class="summary-label">zones</div></div>
+  <div class="summary-card"><div class="summary-num">18</div><div class="summary-label">pages publiques</div></div>
+  <div class="summary-card"><div class="summary-num">40</div><div class="summary-label">pages privées</div></div>
+</div>
+
+<div class="zone" id="z1">
+  <div class="zone-header" onclick="toggle('z1')" style="background: #EEEDFE;">
+    <div>
+      <div class="zone-title" style="color:#3C3489;">Zone 1 — Pages publiques (visiteurs)</div>
+      <div class="zone-meta"><span class="badge" style="background:#CECBF6;color:#26215C;">18 pages</span><span style="font-size:11px;color:#534AB7;">Accessible sans connexion</span></div>
+    </div>
+    <span class="chevron" id="chev-z1">▼</span>
+  </div>
+  <div class="zone-body" id="body-z1">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Accueil</div><div class="page-route">/</div><div class="page-desc">Hero, verset du jour, prochains événements, dernier sermon, CTA inscription</div></div>
+      <div class="page-item"><div class="page-name">À propos</div><div class="page-route">/a-propos</div><div class="page-desc">Histoire Vineyard, mission, valeurs, fondateurs, timeline</div></div>
+      <div class="page-item"><div class="page-name">Notre équipe</div><div class="page-route">/equipe</div><div class="page-desc">Grille des pasteurs et leaders avec fiches détaillées</div></div>
+      <div class="page-item"><div class="page-name">Fiche pasteur</div><div class="page-route">/equipe/:slug</div><div class="page-desc">Photo, biographie, ministère, contacts, sermons du pasteur</div></div>
+      <div class="page-item"><div class="page-name">Nos églises</div><div class="page-route">/eglises</div><div class="page-desc">Carte interactive + liste des congrégations par région</div></div>
+      <div class="page-item"><div class="page-name">Fiche église</div><div class="page-route">/eglises/:slug</div><div class="page-desc">Horaires cultes, pasteur, adresse, photos, événements locaux</div></div>
+      <div class="page-item"><div class="page-name">Événements</div><div class="page-route">/evenements</div><div class="page-desc">Calendrier interactif + liste filtrée par type/région/date</div></div>
+      <div class="page-item"><div class="page-name">Détail événement</div><div class="page-route">/evenements/:slug</div><div class="page-desc">Description, lieu, intervenants, inscription, galerie</div></div>
+      <div class="page-item"><div class="page-name">Cultes en direct</div><div class="page-route">/direct</div><div class="page-desc">Player YouTube Live, programme, prochains lives, replays récents</div></div>
+      <div class="page-item"><div class="page-name">Replays</div><div class="page-route">/replays</div><div class="page-desc">Archives vidéo des cultes, filtres date/prédicateur/église</div></div>
+      <div class="page-item"><div class="page-name">Sermons</div><div class="page-route">/sermons</div><div class="page-desc">Bibliothèque audio/vidéo avec filtres thème, série, prédicateur</div></div>
+      <div class="page-item"><div class="page-name">Détail sermon</div><div class="page-route">/sermons/:slug</div><div class="page-desc">Player audio+vidéo, notes PDF, partage, ressources liées</div></div>
+      <div class="page-item"><div class="page-name">Ministères</div><div class="page-route">/ministeres</div><div class="page-desc">Grille des ministères actifs avec description courte</div></div>
+      <div class="page-item"><div class="page-name">Détail ministère</div><div class="page-route">/ministeres/:slug</div><div class="page-desc">Vision, équipe, activités, galerie, formulaire implication</div></div>
+      <div class="page-item"><div class="page-name">Blog / Actualités</div><div class="page-route">/actualites</div><div class="page-desc">Articles récents, filtres catégorie/tag, barre de recherche</div></div>
+      <div class="page-item"><div class="page-name">Détail article</div><div class="page-route">/actualites/:slug</div><div class="page-desc">Article complet, auteur, partage réseaux, articles liés, commentaires</div></div>
+      <div class="page-item"><div class="page-name">Faire un don</div><div class="page-route">/dons</div><div class="page-desc">Formulaire dons (MTN, Orange, carte), campagnes, transparence</div></div>
+      <div class="page-item"><div class="page-name">Contact</div><div class="page-route">/contact</div><div class="page-desc">Formulaire, Google Maps, adresse, WhatsApp Business</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z2">
+  <div class="zone-header" onclick="toggle('z2')" style="background: #E1F5EE;">
+    <div>
+      <div class="zone-title" style="color:#085041;">Zone 2 — Authentification</div>
+      <div class="zone-meta"><span class="badge" style="background:#9FE1CB;color:#04342C;">5 pages</span><span style="font-size:11px;color:#0F6E56;">Connexion, inscription, récupération</span></div>
+    </div>
+    <span class="chevron" id="chev-z2">▼</span>
+  </div>
+  <div class="zone-body" id="body-z2">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Connexion</div><div class="page-route">/connexion</div><div class="page-desc">Email/mot de passe, OAuth Google/Facebook, lien inscription</div></div>
+      <div class="page-item"><div class="page-name">Inscription</div><div class="page-route">/inscription</div><div class="page-desc">Formulaire complet : nom, email, église locale, ministère, photo</div></div>
+      <div class="page-item"><div class="page-name">Mot de passe oublié</div><div class="page-route">/mot-de-passe-oublie</div><div class="page-desc">Email de réinitialisation, instructions</div></div>
+      <div class="page-item"><div class="page-name">Réinitialiser MDP</div><div class="page-route">/reinitialiser/:token</div><div class="page-desc">Nouveau mot de passe avec validation du token</div></div>
+      <div class="page-item"><div class="page-name">Vérification email</div><div class="page-route">/verifier-email/:token</div><div class="page-desc">Confirmation d'inscription, redirection vers onboarding</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z3">
+  <div class="zone-header" onclick="toggle('z3')" style="background: #E6F1FB;">
+    <div>
+      <div class="zone-title" style="color:#0C447C;">Zone 3 — Espace membre (connecté)</div>
+      <div class="zone-meta"><span class="badge" style="background:#B5D4F4;color:#042C53;">12 pages</span><span style="font-size:11px;color:#185FA5;">Accès membres après connexion</span></div>
+    </div>
+    <span class="chevron" id="chev-z3">▼</span>
+  </div>
+  <div class="zone-body" id="body-z3">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Tableau de bord membre</div><div class="page-route">/mon-espace</div><div class="page-desc">Résumé activité, événements inscrits, dons récents, notifications, plan lecture</div></div>
+      <div class="page-item"><div class="page-name">Mon profil</div><div class="page-route">/mon-espace/profil</div><div class="page-desc">Modifier photo, infos personnelles, église, préférences</div></div>
+      <div class="page-item"><div class="page-name">Mes dons</div><div class="page-route">/mon-espace/dons</div><div class="page-desc">Historique, reçus PDF téléchargeables, total annuel, attestation fiscale</div></div>
+      <div class="page-item"><div class="page-name">Mes inscriptions</div><div class="page-route">/mon-espace/evenements</div><div class="page-desc">Événements passés et futurs, QR code de présence, annulation</div></div>
+      <div class="page-item"><div class="page-name">Plan de lecture</div><div class="page-route">/mon-espace/lecture</div><div class="page-desc">Progression, verset du jour, historique, choix de plan</div></div>
+      <div class="page-item"><div class="page-name">Mes favoris</div><div class="page-route">/mon-espace/favoris</div><div class="page-desc">Sermons, articles, musiques mis en favoris</div></div>
+      <div class="page-item"><div class="page-name">Ma cellule</div><div class="page-route">/mon-espace/cellule</div><div class="page-desc">Membres, agenda, responsable, ressources du groupe</div></div>
+      <div class="page-item"><div class="page-name">Mes notifications</div><div class="page-route">/mon-espace/notifications</div><div class="page-desc">Centre de notifications, préférences, marquage lu/non-lu</div></div>
+      <div class="page-item"><div class="page-name">Annuaire membres</div><div class="page-route">/mon-espace/annuaire</div><div class="page-desc">Recherche membres par nom, église, ministère</div></div>
+      <div class="page-item"><div class="page-name">Demande de prière</div><div class="page-route">/mon-espace/priere</div><div class="page-desc">Formulaire soumission, suivi des demandes passées</div></div>
+      <div class="page-item"><div class="page-name">Mon témoignage</div><div class="page-route">/mon-espace/temoignage</div><div class="page-desc">Éditeur, confidentialité (privé/membres/public)</div></div>
+      <div class="page-item"><div class="page-name">Paramètres compte</div><div class="page-route">/mon-espace/parametres</div><div class="page-desc">Mot de passe, 2FA, langue, supprimer compte (RGPD)</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z4">
+  <div class="zone-header" onclick="toggle('z4')" style="background: #FAEEDA;">
+    <div>
+      <div class="zone-title" style="color:#633806;">Zone 4 — Musique Vineyard</div>
+      <div class="zone-meta"><span class="badge" style="background:#FAC775;color:#412402;">5 pages</span><span style="font-size:11px;color:#854F0B;">Streaming musical intégré</span></div>
+    </div>
+    <span class="chevron" id="chev-z4">▼</span>
+  </div>
+  <div class="zone-body" id="body-z4">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Accueil musique</div><div class="page-route">/musique</div><div class="page-desc">Playlists thématiques, récemment ajoutés, top écoutes, radio Vineyard</div></div>
+      <div class="page-item"><div class="page-name">Bibliothèque</div><div class="page-route">/musique/bibliotheque</div><div class="page-desc">Albums, artistes, tous les titres, recherche</div></div>
+      <div class="page-item"><div class="page-name">Détail album</div><div class="page-route">/musique/albums/:slug</div><div class="page-desc">Tracklist, jaquette, artiste, écoute, téléchargement (membres)</div></div>
+      <div class="page-item"><div class="page-name">Détail artiste</div><div class="page-route">/musique/artistes/:slug</div><div class="page-desc">Discographie, biographie, titres populaires</div></div>
+      <div class="page-item"><div class="page-name">Mes playlists</div><div class="page-route">/musique/mes-playlists</div><div class="page-desc">Playlists personnelles créées par le membre, partage</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z5">
+  <div class="zone-header" onclick="toggle('z5')" style="background: #FAECE7;">
+    <div>
+      <div class="zone-title" style="color:#712B13;">Zone 5 — Ressources spirituelles</div>
+      <div class="zone-meta"><span class="badge" style="background:#F5C4B3;color:#4A1B0C;">6 pages</span><span style="font-size:11px;color:#993C1D;">Études, formations, documents</span></div>
+    </div>
+    <span class="chevron" id="chev-z5">▼</span>
+  </div>
+  <div class="zone-body" id="body-z5">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Ressources</div><div class="page-route">/ressources</div><div class="page-desc">Hub central : études, livres, documents, formations</div></div>
+      <div class="page-item"><div class="page-name">Études bibliques</div><div class="page-route">/ressources/etudes</div><div class="page-desc">Articles approfondis, filtres livre/thème/niveau, PDF</div></div>
+      <div class="page-item"><div class="page-name">Plans de lecture</div><div class="page-route">/ressources/plans-lecture</div><div class="page-desc">Catalogue des plans (30/90/365 jours), inscription, progression</div></div>
+      <div class="page-item"><div class="page-name">Livres recommandés</div><div class="page-route">/ressources/livres</div><div class="page-desc">Catalogue livres, avis pasteurs, liens d'achat</div></div>
+      <div class="page-item"><div class="page-name">Documents officiels</div><div class="page-route">/ressources/documents</div><div class="page-desc">Déclarations de foi, statuts, règlements, téléchargement PDF</div></div>
+      <div class="page-item"><div class="page-name">Formations</div><div class="page-route">/ressources/formations</div><div class="page-desc">Parcours certifiants, quiz, attestations, progression</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z6">
+  <div class="zone-header" onclick="toggle('z6')" style="background: #EAF3DE;">
+    <div>
+      <div class="zone-title" style="color:#27500A;">Zone 6 — Administration (back-office)</div>
+      <div class="zone-meta"><span class="badge" style="background:#C0DD97;color:#173404;">18 pages</span><span style="font-size:11px;color:#3B6D11;">Accès admin et gestionnaires</span></div>
+    </div>
+    <span class="chevron" id="chev-z6">▼</span>
+  </div>
+  <div class="zone-body" id="body-z6">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Dashboard admin</div><div class="page-route">/admin</div><div class="page-desc">KPIs globaux, alertes système, activité récente, santé infrastructure</div></div>
+      <div class="page-item"><div class="page-name">Gestion membres</div><div class="page-route">/admin/membres</div><div class="page-desc">Liste, filtres, export Excel, rôles, transfert d'église</div></div>
+      <div class="page-item"><div class="page-name">Fiche membre admin</div><div class="page-route">/admin/membres/:id</div><div class="page-desc">Profil complet, historique dons, activité, modification rôle</div></div>
+      <div class="page-item"><div class="page-name">Gestion événements</div><div class="page-route">/admin/evenements</div><div class="page-desc">CRUD événements, récurrents, liste inscrits, statistiques</div></div>
+      <div class="page-item"><div class="page-name">Gestion contenus</div><div class="page-route">/admin/contenus</div><div class="page-desc">Articles, sermons, ressources — publication, modération, archives</div></div>
+      <div class="page-item"><div class="page-name">Éditeur article</div><div class="page-route">/admin/contenus/article/:id</div><div class="page-desc">WYSIWYG, images, publication différée, catégories, SEO</div></div>
+      <div class="page-item"><div class="page-name">Gestion sermons</div><div class="page-route">/admin/sermons</div><div class="page-desc">Upload audio/vidéo, métadonnées, séries, statistiques écoutes</div></div>
+      <div class="page-item"><div class="page-name">Gestion musique</div><div class="page-route">/admin/musique</div><div class="page-desc">Catalogue albums/titres, playlists éditoriales, droits</div></div>
+      <div class="page-item"><div class="page-name">Gestion ministères</div><div class="page-route">/admin/ministeres</div><div class="page-desc">CRUD ministères, responsables, galerie, demandes d'implication</div></div>
+      <div class="page-item"><div class="page-name">Gestion églises</div><div class="page-route">/admin/eglises</div><div class="page-desc">CRUD congrégations, responsables, horaires, coordonnées GPS</div></div>
+      <div class="page-item"><div class="page-name">Gestion cellules</div><div class="page-route">/admin/cellules</div><div class="page-desc">Création, responsables, membres, rapports de présence</div></div>
+      <div class="page-item"><div class="page-name">Gestion medias</div><div class="page-route">/admin/medias</div><div class="page-desc">Bibliothèque fichiers centralisée, upload, dossiers, recherche</div></div>
+      <div class="page-item"><div class="page-name">Newsletter</div><div class="page-route">/admin/newsletter</div><div class="page-desc">Éditeur drag-and-drop, segmentation, stats ouverture/clics</div></div>
+      <div class="page-item"><div class="page-name">Lives programmés</div><div class="page-route">/admin/lives</div><div class="page-desc">Planification URL YouTube, notifications push, statistiques audience</div></div>
+      <div class="page-item"><div class="page-name">Modération</div><div class="page-route">/admin/moderation</div><div class="page-desc">Commentaires, témoignages, signalements à traiter</div></div>
+      <div class="page-item"><div class="page-name">Journaux d'audit</div><div class="page-route">/admin/logs</div><div class="page-desc">Toutes les actions critiques, filtres, export CSV</div></div>
+      <div class="page-item"><div class="page-name">Gestion rôles / RBAC</div><div class="page-route">/admin/roles</div><div class="page-desc">Matrice permissions par rôle, modification, historique</div></div>
+      <div class="page-item"><div class="page-name">Configuration site</div><div class="page-route">/admin/configuration</div><div class="page-desc">Logo, couleurs, textes globaux, réseaux sociaux, mode maintenance</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="zone" id="z7">
+  <div class="zone-header" onclick="toggle('z7')" style="background: #FCEBEB;">
+    <div>
+      <div class="zone-title" style="color:#791F1F;">Zone 7 — Finances (accès restreint)</div>
+      <div class="zone-meta"><span class="badge" style="background:#F7C1C1;color:#501313;">13 pages</span><span style="font-size:11px;color:#A32D2D;">Admin financier et trésorier</span></div>
+    </div>
+    <span class="chevron" id="chev-z7">▼</span>
+  </div>
+  <div class="zone-body" id="body-z7">
+    <div class="pages-grid">
+      <div class="page-item"><div class="page-name">Dashboard financier</div><div class="page-route">/admin/finances</div><div class="page-desc">Encaissements temps réel, solde, graphiques jour/semaine/mois</div></div>
+      <div class="page-item"><div class="page-name">Tableau de bord dons</div><div class="page-route">/admin/finances/dons</div><div class="page-desc">Flux dons live, filtres canal (MTN/Orange/carte), alertes</div></div>
+      <div class="page-item"><div class="page-name">Saisie transaction</div><div class="page-route">/admin/finances/saisie</div><div class="page-desc">Formulaire entrée/sortie, pièce jointe, catégorie, brouillon</div></div>
+      <div class="page-item"><div class="page-name">Validation dépenses</div><div class="page-route">/admin/finances/validation</div><div class="page-desc">File d'attente, approbation/rejet avec motif, circuit 3 niveaux</div></div>
+      <div class="page-item"><div class="page-name">Gestion comptes</div><div class="page-route">/admin/finances/comptes</div><div class="page-desc">Multi-comptes (national + locaux), soldes, rapprochement bancaire</div></div>
+      <div class="page-item"><div class="page-name">Budget prévisionnel</div><div class="page-route">/admin/finances/budget</div><div class="page-desc">Élaboration, suivi réel vs prévu, alertes dépassement</div></div>
+      <div class="page-item"><div class="page-name">Projets spéciaux</div><div class="page-route">/admin/finances/projets</div><div class="page-desc">Enveloppes dédiées, dons affectés, dépenses, solde temps réel</div></div>
+      <div class="page-item"><div class="page-name">Campagnes de dons</div><div class="page-route">/admin/finances/campagnes</div><div class="page-desc">Objectifs, progression, stats, gestion remboursements</div></div>
+      <div class="page-item"><div class="page-name">Rapport mensuel</div><div class="page-route">/admin/finances/rapport-mensuel</div><div class="page-desc">Vue consolidée, génération PDF, export Excel, envoi email</div></div>
+      <div class="page-item"><div class="page-name">Bilan annuel</div><div class="page-route">/admin/finances/bilan</div><div class="page-desc">Rapport annuel complet, signature électronique, publication publique</div></div>
+      <div class="page-item"><div class="page-name">Audit trail</div><div class="page-route">/admin/finances/audit</div><div class="page-desc">Journal immuable, hash chaîné, export signé, consultation seule</div></div>
+      <div class="page-item"><div class="page-name">Import relevés bancaires</div><div class="page-route">/admin/finances/import</div><div class="page-desc">Parseur CSV/OFX, matching automatique, écarts signalés</div></div>
+      <div class="page-item"><div class="page-name">Rapport public</div><div class="page-route">/transparence</div><div class="page-desc">Page PUBLIQUE — indicateurs agrégés, infographies, bilan annuel</div><div class="tag" style="background:#EAF3DE;color:#27500A;">public</div></div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+function toggle(id) {
+  const body = document.getElementById('body-' + id);
+  const chev = document.getElementById('chev-' + id);
+  const open = body.classList.toggle('open');
+  chev.textContent = open ? '▲' : '▼';
+}
+toggle('z1');
+</script>

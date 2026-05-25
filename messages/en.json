@@ -1,0 +1,124 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "team": "Team",
+    "churches": "Find a Church",
+    "events": "Events",
+    "live": "Live",
+    "sermons": "Sermons",
+    "ministries": "Ministries",
+    "news": "Blog",
+    "donate": "Donate",
+    "contact": "Contact",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "mySpace": "My Space",
+    "logout": "Sign Out"
+  },
+  "home": {
+    "hero": {
+      "welcome": "Welcome Home",
+      "title": "Sacred Sanctuary",
+      "subtitle": "A community rooted in grace, flourishing in radical love and service at the heart of Cameroon.",
+      "cta_primary": "Join Us Sunday",
+      "cta_secondary": "Our Ministries"
+    },
+    "dna": {
+      "title": "Vineyard DNA",
+      "subtitle": "Our Essence",
+      "love": {
+        "title": "Radical Love",
+        "description": "We welcome everyone unconditionally, reflecting divine hospitality through authentic relationships."
+      },
+      "growth": {
+        "title": "Spiritual Growth",
+        "description": "Cultivating a deep relationship with God through prayer, study and daily practice of faith."
+      },
+      "impact": {
+        "title": "Global Impact",
+        "description": "Extending God's Kingdom beyond our walls, responding to the needs of our nation and the world."
+      }
+    },
+    "events": {
+      "title": "Gatherings & Retreats",
+      "subtitle": "Moments of Sharing",
+      "viewAll": "View full calendar"
+    },
+    "latestMessage": {
+      "title": "Latest Message",
+      "subtitle": "Weekly Inspiration"
+    },
+    "newsletter": {
+      "title": "Stay Connected",
+      "subtitle": "Receive our news, events and encouragements directly in your inbox.",
+      "placeholder": "Your email address",
+      "subscribe": "Subscribe",
+      "privacy": "We respect your privacy. Unsubscribe at any time."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Sign In",
+      "email": "Email address",
+      "password": "Password",
+      "submit": "Sign In",
+      "forgotPassword": "Forgot password?",
+      "noAccount": "Don't have an account?",
+      "register": "Sign Up",
+      "orContinueWith": "Or continue with"
+    },
+    "register": {
+      "title": "Create an account",
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Email address",
+      "phone": "Phone",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "church": "Your church",
+      "submit": "Create my account",
+      "hasAccount": "Already have an account?",
+      "login": "Sign In"
+    }
+  },
+  "donations": {
+    "title": "Make a Donation",
+    "subtitle": "Your generosity supports the mission of Vineyard Cameroon",
+    "amount": "Amount",
+    "currency": "XAF",
+    "method": "Payment method",
+    "mtn": "MTN Mobile Money",
+    "orange": "Orange Money",
+    "card": "Credit card",
+    "phone": "Phone number",
+    "submit": "Confirm donation",
+    "anonymous": "Anonymous donation",
+    "receipt": "I want a tax receipt"
+  },
+  "footer": {
+    "description": "A community passionate about God's presence and love for our neighbors.",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "newsletter": "Newsletter",
+    "copyright": "© 2026 Vineyard Cameroun. All rights reserved.",
+    "madeWith": "Made with love in Cameroon"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "readMore": "Read more",
+    "seeAll": "See all",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "filter": "Filter",
+    "noResults": "No results found"
+  }
+}

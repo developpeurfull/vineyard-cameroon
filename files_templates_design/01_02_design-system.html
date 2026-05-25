@@ -1,0 +1,332 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vineyard Cameroun | Sanctuaire Sacré</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#f6eef7",
+                        "surface-tint": "#7548a9",
+                        "on-surface-variant": "#4b4451",
+                        "primary-fixed-dim": "#dbb8ff",
+                        "tertiary": "#432a00",
+                        "outline-variant": "#cdc3d2",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#735a00",
+                        "secondary": "#755b00",
+                        "primary": "#431076",
+                        "outline": "#7c7482",
+                        "on-tertiary-fixed": "#291800",
+                        "surface-dim": "#dfd7e1",
+                        "on-tertiary-container": "#dbab65",
+                        "on-secondary-fixed": "#241a00",
+                        "surface-bright": "#fff7ff",
+                        "background": "#fff7ff",
+                        "on-primary-fixed": "#2b0053",
+                        "surface-container-low": "#f9f1fa",
+                        "surface": "#fff7ff",
+                        "inverse-primary": "#dbb8ff",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-background": "#1e1a21",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#ffe08e",
+                        "tertiary-fixed": "#ffddb1",
+                        "secondary-container": "#fed255",
+                        "inverse-surface": "#332f36",
+                        "primary-fixed": "#efdbff",
+                        "on-tertiary-fixed-variant": "#614001",
+                        "on-primary-fixed-variant": "#5c2e8f",
+                        "surface-variant": "#e8e0e9",
+                        "on-primary-container": "#cda0ff",
+                        "tertiary-fixed-dim": "#f0be76",
+                        "on-primary": "#ffffff",
+                        "on-surface": "#1e1a21",
+                        "secondary-fixed-dim": "#ecc246",
+                        "primary-container": "#5b2d8e",
+                        "tertiary-container": "#603f00",
+                        "surface-container-highest": "#e8e0e9",
+                        "on-secondary-fixed-variant": "#584400",
+                        "surface-container-high": "#eee6ef",
+                        "on-error": "#ffffff",
+                        "surface-container": "#f4ebf5"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.8rem", "xl": "1.2rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>.glass-nav {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 247, 255, 0.8)
+    }
+.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAD6Za99LfEHtYbKIAg-UWtIVAvcUPdQw1JMkuQ_vjXwIOgJ3lla8D2-XySVuyFdlcS3dKZzALNN-WRgDFp-HJW1DToVlaEX-mlm4bz4PLnacOKk15uC2JluhOK-_kuRprTb0Ofc0i16k0yGbnx_3L8k5py-4Dx9Mm0J3piuvSzy-yrCYOxrQj4PXtKF6N1qKAfbwz04cw9EA5EwZgri-xoDvvoROQHk2fYHYciz9xYkgPc6IHrFE6AkbzMmTCXmLGts4W5DOmjyJaN);
+    opacity: 0.03;
+    pointer-events: none
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container">
+<!-- Top Navigation Bar -->
+<nav class="docked full-width top-0 sticky z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md shadow-sm no-line tonal-shift bg-surface-container-low">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold text-[#431076] dark:text-purple-300 italic font-headline tracking-tight">
+                Vineyard Cameroun
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Noto_Serif'] font-bold text-lg tracking-tight">
+<a class="text-[#755B00] dark:text-amber-400 border-b-2 border-[#755B00] pb-1" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors" href="#">Events</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors" href="#">Sermons</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-[#431076] transition-colors" href="#">Ministries</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-bold text-sm scale-95 active:scale-90 transition-transform duration-200">
+                    Donate
+                </button>
+<span class="material-symbols-outlined text-primary text-2xl cursor-pointer" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[921px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-primary/20 z-10"></div>
+<img alt="Lever de soleil sur le mont Cameroun" class="absolute inset-0 w-full h-full object-cover" data-alt="Atomspheric sunrise over a misty Cameroon mountain landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj2L60U5u1qDVcEoQ6XQhsRzVFYyK4UJ6ksb08tdpHft0M1XjNY7330ab6SlVylF0TFU7p0C30tDAdvLv1Q8CFEqLoIRUgT_t6o0OKAXWyChb9iG3rRkaI4PiwSk3INUNjN6FacJjdv_kAYx916JjxD2XkJ1DndU7edpVziVmEvaS99lhqWudmPDyYqU2iiDvF5g-HF9rZlM9R9k_yWsg-D4dEFFMapVrUBgd6mSWjnk-OJT7RSIxlNbnJDLtVnQCSphc1WUTZ8BbS"/>
+<div class="grain-overlay absolute inset-0 z-20"></div>
+<div class="relative z-30 text-center px-6 max-w-5xl">
+<h2 class="text-white font-headline text-xl md:text-2xl uppercase tracking-[0.3em] mb-4">Bienvenue à la Maison</h2>
+<h1 class="text-white font-headline text-6xl md:text-[5.5rem] font-extrabold leading-tight mb-8">
+                    *Sacred Sanctuary*
+                </h1>
+<p class="text-white/90 font-body text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-light">
+                    Une communauté enracinée dans la grâce, s'épanouissant dans l'amour radical et le service au cœur du Cameroun.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-lg font-bold shadow-xl hover:translate-y-[-2px] transition-transform">
+                        Nous Rejoindre Dimanche
+                    </button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-lg font-bold hover:bg-white/20 transition-all">
+                        Nos Ministères
+                    </button>
+</div>
+</div>
+</section>
+<!-- Our DNA Section -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h3 class="text-secondary font-headline italic text-2xl mb-2">Notre Essence</h3>
+<h2 class="text-primary font-headline text-5xl font-bold">L'ADN Vineyard</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- DNA Card 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-2xl shadow-lg border-b-4 border-secondary group hover:translate-y-[-8px] transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 block" data-icon="favorite">favorite</span>
+<h4 class="font-headline text-2xl font-bold text-primary mb-4">Amour Radical</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                            Nous accueillons chacun sans condition, reflétant l'hospitalité divine à travers des relations authentiques et une compassion active.
+                        </p>
+</div>
+<!-- DNA Card 2 -->
+<div class="bg-primary text-white p-10 rounded-2xl shadow-xl scale-105 z-10 group hover:translate-y-[-8px] transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-secondary-container mb-6 block" data-icon="auto_awesome">auto_awesome</span>
+<h4 class="font-headline text-2xl font-bold mb-4">Croissance Spirituelle</h4>
+<p class="text-white/80 leading-relaxed">
+                            Cultiver une relation profonde avec Dieu par la prière, l'étude et la pratique quotidienne de la foi dans le monde moderne.
+                        </p>
+</div>
+<!-- DNA Card 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-2xl shadow-lg border-b-4 border-secondary group hover:translate-y-[-8px] transition-all duration-300">
+<span class="material-symbols-outlined text-4xl text-secondary mb-6 block" data-icon="public">public</span>
+<h4 class="font-headline text-2xl font-bold text-primary mb-4">Impact Global</h4>
+<p class="text-on-surface-variant leading-relaxed">
+                            Étendre le Royaume de Dieu au-delà de nos murs, en répondant aux besoins de notre nation et du monde avec audace.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Message Section -->
+<section class="py-24 px-8 bg-surface relative overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative bg-surface-container p-4 rounded-3xl shadow-2xl">
+<img alt="Dernier Message" class="w-full aspect-video object-cover rounded-2xl" data-alt="A cinematic shot of a modern pulpit in soft purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt07IwjLT2ouhhYLJhsJx5UE1xmISJvzomRkgOYE2r0sKjCml4AIEIuLr_iJs0E7cCu7XvnJ1Wi4iCSzCCSFP-FpFu71XJoEx59SS_3X5jUcPNp7uUQyvfSFBFTZNMRTiLFpRiT_62lJ2X7Xk6b918rRtaWmMiqLFnYOomOSMQZKF6-uTJc6FaCisVIGblJsOqCDdmfz4tbj_KCMf5t279x5kArDP-hT2-T_c0-B1jZ4-FukLPmA5T84SMfgztYPm20bnCzVgKLr-0"/>
+<!-- Minimalist Audio/Video Player -->
+<div class="mt-8 px-4 pb-4">
+<div class="flex items-center justify-between mb-4">
+<div>
+<h5 class="font-bold text-primary">Vivre l'Impossible</h5>
+<p class="text-xs text-on-surface-variant">Pasteur Jean-Paul | 12 Mai 2024</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="download">download</span>
+</div>
+</div>
+<div class="h-1 bg-outline-variant rounded-full w-full mb-6 relative">
+<div class="absolute top-0 left-0 h-full w-1/3 bg-secondary rounded-full"></div>
+<div class="absolute top-1/2 left-1/3 -translate-y-1/2 w-3 h-3 bg-secondary rounded-full border-2 border-white"></div>
+</div>
+<div class="flex items-center justify-center gap-8">
+<span class="material-symbols-outlined text-3xl text-on-surface-variant cursor-pointer" data-icon="replay_10">replay_10</span>
+<button class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center shadow-lg hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-4xl" data-icon="play_arrow" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<span class="material-symbols-outlined text-3xl text-on-surface-variant cursor-pointer" data-icon="forward_30">forward_30</span>
+</div>
+<div class="flex justify-between mt-4 text-[10px] font-mono text-on-surface-variant">
+<span>12:45</span>
+<span>38:20</span>
+</div>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-secondary font-headline italic text-2xl mb-2">Inspiration Hebdomadaire</h3>
+<h2 class="text-primary font-headline text-5xl font-bold mb-8 leading-tight">Le Message Récent</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Découvrez notre dernier enseignement sur la transformation intérieure et l'audace de la foi. Nos messages sont conçus pour vous équiper dans votre marche quotidienne avec le Christ.
+                    </p>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant hover:bg-surface-container-low transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary" data-icon="description">description</span>
+<span class="font-medium">Notes de sermon (PDF)</span>
+<span class="material-symbols-outlined ml-auto opacity-0 group-hover:opacity-100 transition-opacity" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl border border-outline-variant hover:bg-surface-container-low transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary" data-icon="podcast">podcasts</span>
+<span class="font-medium">S'abonner sur Apple Podcasts</span>
+<span class="material-symbols-outlined ml-auto opacity-0 group-hover:opacity-100 transition-opacity" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Gatherings & Retreats Section -->
+<section class="py-24 px-8 bg-surface-container-high relative">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h3 class="text-secondary font-headline italic text-2xl mb-2">Moments de Partage</h3>
+<h2 class="text-primary font-headline text-5xl font-bold">Rassemblements &amp; Retraites</h2>
+</div>
+<button class="text-primary font-bold flex items-center gap-2 hover:underline">
+                        Voir tout le calendrier <span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Event Card 1 -->
+<div class="group relative aspect-[4/5] rounded-2xl overflow-hidden shadow-xl">
+<img alt="Retraite de Jeunes" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Groups of people gathered around a campfire at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeq5zeoM7f09yEZKQqz354l9WzsziLqRMsUUj4GfiKOwADy83xQOGXKhkgCNAfCpXGbge0pnNxW43DoFo9W1gTsnEepCtXAojllNBlSaS4cXM8YF9DSXuWcccjGANgJ9JSvi5_AHV8wtzjYGAMlhotPJqfdR7XRsRetLafisRs9s2kgioApoOSXjd273-w8pfnkrWFR6QskJLoadnm5QAwMoNrtVhb8cyqcP4opRm827Xock8o9lvbuLtfSBVXMXBNv-Y9f7ZcaDhy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<div class="bg-secondary text-on-secondary inline-block px-3 py-1 rounded text-xs font-bold uppercase mb-4 tracking-wider">Retraite Spéciale</div>
+<h4 class="font-headline text-3xl font-bold mb-2">Sommet des Jeunes 2024</h4>
+<p class="text-white/80 text-sm mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Kribi, Cameroun
+                            </p>
+<button class="bg-white text-primary px-6 py-2 rounded-lg font-bold text-sm">En savoir plus</button>
+</div>
+</div>
+<!-- Event Card 2 -->
+<div class="group relative aspect-[4/5] rounded-2xl overflow-hidden shadow-xl mt-0 md:mt-12">
+<img alt="Soirée de Louange" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Crowd of people with hands raised in worship under amber lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE6r-RukcZTr4TEtY9uRNUplEdJq-AP9nnTxVaVd0AjdoQ8IeS3GNh0-Y_RGcIRXKIcqAOD2cc1_pYZip8NPmlVyYtT6dNu3NkZRTEs3mf9Arnm0KB8mpQMYUQ-3FkbxMHLsXhs7MUWLbMSz1crGSG6yc08NfmPxAdM0ijvQ5u005IeGO-OIapf7D95yh9KT838eCigbiv-I6KhHP4JdZFg9HrCQ_kVlToPoVsKaZRdaPT2wo_hi_c-suFeMkeyBDwsKy4FccufMdo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<div class="bg-secondary text-on-secondary inline-block px-3 py-1 rounded text-xs font-bold uppercase mb-4 tracking-wider">Soirée</div>
+<h4 class="font-headline text-3xl font-bold mb-2">Nuit de Gloire</h4>
+<p class="text-white/80 text-sm mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Yaoundé, Centre
+                            </p>
+<button class="bg-white text-primary px-6 py-2 rounded-lg font-bold text-sm">Réserver</button>
+</div>
+</div>
+<!-- Event Card 3 -->
+<div class="group relative aspect-[4/5] rounded-2xl overflow-hidden shadow-xl">
+<img alt="Petit groupe" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Small group of friends talking and laughing in a cozy living room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQEPoqlrwNNjnAhrIvQqPrCmI7cPsz1mxy2IEQf7akiJBtbEfCBvc6RI2CB05RByGk9g8NmZEGbpkASci3-7DeiTKVOG1hdpmz8S6SQGRwDtfI3PolVR1PUDgqQpqP9OlNuOvfkvG_WsrkVYJih2OCDwKYL7w4oNBeMJMfGag24Mp0jBw1dGP8ZoobnaZXjh4YPWmF3k65Q30tmM56Rcj31njztq9V95p59Iqr2LU5ojUKbOQcQ1LOIiDu7H40ko2Pzvc5lzqFAldz"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
+<div class="absolute bottom-0 p-8 text-white">
+<div class="bg-secondary text-on-secondary inline-block px-3 py-1 rounded text-xs font-bold uppercase mb-4 tracking-wider">Hebdomadaire</div>
+<h4 class="font-headline text-3xl font-bold mb-2">Petits Groupes de Maison</h4>
+<p class="text-white/80 text-sm mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span> Divers quartiers
+                            </p>
+<button class="bg-white text-primary px-6 py-2 rounded-lg font-bold text-sm">Trouver un groupe</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-900 w-full py-12 px-8 mt-auto border-t border-slate-100 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-7xl mx-auto font-['Inter'] text-sm leading-relaxed">
+<div class="space-y-4">
+<div class="font-['Noto_Serif'] italic font-semibold text-[#755B00] text-2xl">
+                    Vineyard Cameroun
+                </div>
+<p class="text-slate-500 dark:text-slate-400">
+                    B.P. 1234, Rue de la Paix<br/>
+                    Douala, Cameroun<br/>
+                    contact@vineyardcameroun.org
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="youtube_activity">youtube_activity</span>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="instagram">retweet</span>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white uppercase tracking-widest text-xs">Navigation</h4>
+<ul class="space-y-2">
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-opacity" href="#">Contact Us</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-opacity" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-opacity" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white uppercase tracking-widest text-xs">Support</h4>
+<ul class="space-y-2">
+<li><a class="underline text-[#755B00] font-bold" href="#">Give Online</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-opacity" href="#">Témoignages</a></li>
+<li><a class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-opacity" href="#">Bénévolat</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold text-slate-900 dark:text-white uppercase tracking-widest text-xs">Newsletter</h4>
+<p class="text-slate-500 dark:text-slate-400">Inscrivez-vous pour recevoir nos nouvelles spirituelles.</p>
+<div class="flex">
+<input class="bg-white border-none rounded-l-lg text-sm w-full focus:ring-secondary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white px-4 rounded-r-lg">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 text-center text-slate-400">
+            © 2024 Vineyard Cameroun. To the glory of God.
+        </div>
+</footer>
+</body></html>

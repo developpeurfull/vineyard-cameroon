@@ -1,0 +1,1 @@
+export default function Page({ params }: { params: { slug: string } }) { return <div className='p-8'><h1 className='font-headline text-3xl font-bold text-primary'>Detail</h1></div>; }

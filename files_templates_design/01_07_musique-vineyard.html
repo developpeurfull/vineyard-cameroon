@@ -1,0 +1,345 @@
+<!-- Musique Vineyard -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#f4ebf5",
+              "on-primary-container": "#cda0ff",
+              "inverse-on-surface": "#f6eef7",
+              "primary-fixed-dim": "#dbb8ff",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary-fixed-variant": "#614001",
+              "surface-container-highest": "#e8e0e9",
+              "tertiary-fixed": "#ffddb1",
+              "surface-variant": "#e8e0e9",
+              "primary": "#431076",
+              "surface": "#fff7ff",
+              "on-tertiary-container": "#dbab65",
+              "on-error-container": "#93000a",
+              "surface-bright": "#fff7ff",
+              "on-tertiary": "#ffffff",
+              "on-surface-variant": "#4b4451",
+              "on-secondary-fixed-variant": "#584400",
+              "on-surface": "#1e1a21",
+              "surface-dim": "#dfd7e1",
+              "on-background": "#1e1a21",
+              "surface-tint": "#7548a9",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "primary-fixed": "#efdbff",
+              "tertiary": "#432a00",
+              "outline": "#7c7482",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed": "#291800",
+              "on-secondary-container": "#735a00",
+              "tertiary-fixed-dim": "#f0be76",
+              "inverse-primary": "#dbb8ff",
+              "secondary-fixed-dim": "#ecc246",
+              "secondary": "#755b00",
+              "on-primary-fixed": "#2b0053",
+              "surface-container-low": "#f9f1fa",
+              "error": "#ba1a1a",
+              "on-secondary": "#ffffff",
+              "background": "#fff7ff",
+              "primary-container": "#5b2d8e",
+              "on-primary": "#ffffff",
+              "outline-variant": "#cdc3d2",
+              "surface-container-high": "#eee6ef",
+              "secondary-fixed": "#ffe08e",
+              "secondary-container": "#fed255",
+              "on-error": "#ffffff",
+              "tertiary-container": "#603f00",
+              "error-container": "#ffdad6",
+              "inverse-surface": "#332f36"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 247, 255, 0.8);
+        }
+        .grainy {
+            position: relative;
+        }
+        .grainy::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.03;
+            z-index: 1;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full flex justify-between items-center px-6 py-4 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-md z-50 shadow-sm">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-bold font-serif text-purple-900 dark:text-purple-300 italic">Vineyard Cameroun</span>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 font-medium transition-colors" href="#">Accueil</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 font-medium transition-colors" href="#">Sermons</a>
+<a class="text-amber-600 dark:text-amber-500 font-semibold border-b-2 border-amber-500 pb-1" href="#">Ministères</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-purple-800 dark:hover:text-purple-300 font-medium transition-colors" href="#">Églises</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 transition-colors">
+<span class="material-symbols-outlined text-purple-900 dark:text-purple-400" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-zinc-100/50 dark:hover:bg-zinc-800/50 transition-colors">
+<span class="material-symbols-outlined text-purple-900 dark:text-purple-400" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 md:pb-12">
+<!-- Hero Section -->
+<section class="grainy relative px-6 py-16 md:py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 space-y-6">
+<h1 class="text-5xl md:text-8xl font-headline font-extrabold text-primary leading-none tracking-tight">
+                            Nos <span class="italic text-secondary">Ministères</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light max-w-2xl leading-relaxed">
+                            Découvrez le cœur battant de notre communauté. Chaque ministère est une porte ouverte pour servir, grandir et transformer des vies au Cameroun.
+                        </p>
+</div>
+<div class="flex-1 relative">
+<div class="w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl rotate-3 transform hover:rotate-0 transition-transform duration-500">
+<img alt="Church worship service" class="w-full h-full object-cover" data-alt="Une chorale joyeuse chantant avec passion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtxZ6EjN3vZlk32XRAjRRwt3f9pZ_0ybiaSB99Dj6Dd3xzwlG0AQVIlQaIgh0FjSs40viKa23fmgRdkL9AelCRcxpuyC9cS1AmLacdbl-ljn3dxvkq0fBs8q9igAD1r8dHQl7UBHfQBPtvHh_EF1DKe9Xcg0ODqwhzv7rLzDxLYKbCGa7K1F1lKNsbxDQeDjyP1bFgv0Ra2kLnRBXbMX4TWPqcj5LPmCXHxPb8J4X34TaB3Hbis-Sa2NzA9SXJU2AlamC9BWT9lhO5"/>
+</div>
+<div class="absolute -bottom-8 -left-8 w-48 h-48 rounded-2xl overflow-hidden shadow-xl -rotate-6 hidden md:block">
+<img alt="Community gathering" class="w-full h-full object-cover" data-alt="Enfants souriants dans une salle de classe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNPbofJLbtd0ZxcjUWappadud40UHxmgcJPzwyihatGU7pXbI38k3K5_9Hm29rIV7dnUkUIKEwhmIvH4tJKEoTWL5OvmD4RNp_3vdO7iKcvR1KbNYC1kwOM4PTaN22rMM31pYwycPvQiPRQ_u9Xf1TiZ0l3Au0kZfiFjC9X4bxXl5pEEwbA5A7U5C9HcNPmP9RuNUrrBWpbPKfKrSEp0DF_p6q4Pio9C9zKOBQtEyUQhJHxXGEKJVshTzOFTVLi0EEYKvlapuOrw5P"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Ministries Bento Grid -->
+<section class="px-6 py-20 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- VYJC - Youth -->
+<div class="md:col-span-8 bg-surface-container-lowest p-8 rounded-2xl shadow-lg border border-outline-variant/30 flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-1/2 aspect-video rounded-xl overflow-hidden">
+<img alt="Youth event" class="w-full h-full object-cover" data-alt="Groupe de jeunes discutant en plein air" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaOY7z0WOTJ1HnA8J18AVBsYBzzV3XPzm-wC1TkSo35VtK4wsxkfJyHV8E4JO0n3m4QbBQEbxOF6k4XoHJTJNMnM2GkmgWtKeu4ZyUyFOte7zzD0QF16NDUX3U5sVjikGOARgMbXbclRXkE6sOIq4QOkR1XWSENDjoN548x-_vZJ_xtqj7zwGfcZGimUWoh_Uc8jIREQZ3Ic0KZ_hHmEKG88E93Xl6o_NU2-oTZ8p9M3zsy2MMzN1v31Dlr0ljICG3tyLM6Kd7lGzU"/>
+</div>
+<div class="flex-1 space-y-4">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" data-icon="rocket_launch">rocket_launch</span>
+<span class="font-label uppercase tracking-widest text-xs font-bold">VYJC</span>
+</div>
+<h3 class="text-3xl font-headline font-bold text-primary">Jeunesse (VYJC)</h3>
+<p class="text-on-surface-variant font-body">Équiper la prochaine génération de leaders chrétiens à travers des rencontres dynamiques et un mentorat authentique.</p>
+<div class="pt-2 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-sm" data-icon="person">person</span>
+</div>
+<div class="text-sm">
+<p class="font-bold text-primary">Responsable</p>
+<p class="text-on-surface-variant">Jean-Paul N'kono</p>
+</div>
+</div>
+<button class="mt-4 px-6 py-3 bg-primary text-on-primary rounded-lg font-label font-bold hover:bg-primary-container transition-all flex items-center gap-2 group">
+                                S'impliquer
+                                <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- ECODIM - Kids -->
+<div class="md:col-span-4 bg-primary text-on-primary p-8 rounded-2xl shadow-lg flex flex-col justify-between">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl text-secondary-container" data-icon="child_care">child_care</span>
+<h3 class="text-2xl font-headline font-bold">ECODIM</h3>
+<p class="text-on-primary-container leading-relaxed">L'école du dimanche réinventée. Un lieu où les enfants rencontrent Dieu par le jeu, le chant et la parole.</p>
+</div>
+<div class="mt-8 space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" data-icon="face">face</span>
+</div>
+<div class="text-sm">
+<p class="font-bold">Mme. Clarisse Etoundi</p>
+<p class="opacity-70">Responsable Ecodim</p>
+</div>
+</div>
+<button class="w-full py-3 border border-on-primary/30 rounded-lg font-label font-bold hover:bg-white/10 transition-colors">
+                                S'impliquer
+                            </button>
+</div>
+</div>
+<!-- Louange -->
+<div class="md:col-span-4 bg-secondary-container text-on-secondary-container p-8 rounded-2xl shadow-lg">
+<div class="flex flex-col h-full justify-between">
+<div class="space-y-4">
+<span class="material-symbols-outlined text-4xl" data-icon="music_note">music_note</span>
+<h3 class="text-2xl font-headline font-bold">Louange</h3>
+<p class="text-on-secondary-fixed-variant">Créer une atmosphère de présence divine à travers l'excellence musicale et la dévotion.</p>
+</div>
+<div class="mt-8">
+<p class="text-xs font-bold uppercase tracking-wider mb-2">Responsable</p>
+<p class="text-lg font-headline font-bold">David Sambo</p>
+<button class="mt-6 w-full py-3 bg-on-secondary-container text-secondary-container rounded-lg font-label font-bold">
+                                    S'impliquer
+                                </button>
+</div>
+</div>
+</div>
+<!-- Intercession -->
+<div class="md:col-span-4 bg-surface-container-highest p-8 rounded-2xl shadow-lg flex flex-col">
+<div class="space-y-4 flex-1">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="volunteer_activism">volunteer_activism</span>
+<h3 class="text-2xl font-headline font-bold text-primary">Intercession</h3>
+<p class="text-on-surface-variant">La sentinelle spirituelle de notre église. Porter les fardeaux de la nation devant le trône de grâce.</p>
+</div>
+<div class="mt-8 border-t border-outline-variant pt-4 flex items-center justify-between">
+<div class="text-sm">
+<p class="font-bold text-primary">Responsable</p>
+<p class="text-on-surface-variant">Marie-Noëlle Mbarga</p>
+</div>
+<button class="p-3 bg-white rounded-full shadow-sm text-primary hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Missions -->
+<div class="md:col-span-4 bg-white p-8 rounded-2xl shadow-lg border border-purple-100 flex flex-col">
+<div class="space-y-4 flex-1">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="public">public</span>
+<h3 class="text-2xl font-headline font-bold text-primary">Missions</h3>
+<p class="text-on-surface-variant">Porter l'Évangile au-delà de nos murs. Aide humanitaire, évangélisation de rue et implantation.</p>
+</div>
+<div class="mt-8 space-y-4">
+<p class="text-sm italic text-secondary font-serif">"Allez par tout le monde..."</p>
+<button class="w-full py-3 bg-surface-container text-primary rounded-lg font-label font-bold border border-primary/10">
+                                S'impliquer
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Activities Gallery -->
+<section class="px-6 py-24">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="text-4xl md:text-5xl font-headline font-bold text-primary">Vie des <span class="italic text-secondary">Ministères</span></h2>
+<p class="text-on-surface-variant mt-4 max-w-xl">Aperçu des moments forts et des activités récentes de nos équipes sur le terrain.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg group relative">
+<img alt="Activity 1" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Une équipe de louange en répétition" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_TEOHZCLVvDzSd1pvzPE4K0wrMeI0giwbpimJtMfLE-I3czmKrqfVwOHlO02hPfKAVBSCpwQr1frefLJQ081SNxalpk_sm8XcMiWxA2jSDGIBEmPdrG_JrNf130fca7B-SvHVDIsKedsgj52oksg3G_konNmOyMxaQSwyC8egBAg1Jgr3brlanP5trNn-znvc6QTjNgFh9EH6ch8EN_3qDNnouIrpEYaDyy9GTryRvwfrJjTbu1ad7y3ccZsUPxmmJriwd_u3xCK9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-label">Répétition Générale - Louange</p>
+</div>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg group relative translate-y-8">
+<img alt="Activity 2" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Jeunes en train de prier ensemble" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALTiCbOTX0OJ-B4iXmbrcEaBC646OeT-A24lV2fl10NIGjtJsshdn_QpHNY3TVRxNiHNQan4vW1gV0OHz27Rz4CFdk8xf1tcFYx6yb9nKEWWQWGHlm2DNMxsOZRqkE6BhaoJMJTJ60SaarZIgOX40PSrLituA6cQ_nV_BJEmXKx9acILBVXBpkUFROUMzBO1ad0BjV9iER3By5byXH0nYoYZVjhNzx7ZB_HwgxPzqr4xCfiXuw4UO048fJK-0vAWvkZxuaYBuIrFuE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-label">Soirée VYJC - Douala</p>
+</div>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg group relative">
+<img alt="Activity 3" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Distribution de nourriture par le ministère des missions" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvArKOCRXpIFcpnwgGC609W__rlwUbVwvdjPNzyGTOYg4hd97KeEgcZZuBeozpRrRd72G0hvCfUcd3j65PG-207kjNUSinVt1HBvUPzOtp1VSMcHuLBLzX_FLFqmGUem6bSTqxeCT9w-QpRruKXGLluYvCWha4vWVfBQlaesmw3mN9qJUeh35byOHbBRd2TGWe9YkWrOh90p5EVx452b8TyL65BVEfiIygQll0Hw4vw5CtPYuBsvk_B9dLvZ9u5Dt0LDcF-kZYWJIQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-label">Action Sociale - Missions</p>
+</div>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden shadow-lg group relative translate-y-8">
+<img alt="Activity 4" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Atelier d'art pour les enfants de l'Ecodim" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcSKEhD_BVDiINF6mNggmB4pct88zTXQ-ta2WlJymlQfX48w4X1HjgGNHfGNKQ7tg6QCFufvCLD6lcqjLq818ywrV2W41wH8AF0IchazwWI7hif4Y6xqZ8m8nxVWqlOuZS8C-tqksplErY_gOA6_ry1GTKNqhzKJiCe5pYYIerO7ChTAiJ6ewxMZo2UVZzjd_ivaVt0v8oAm0nlEPTEB_4MsrMxrZ2aQzF5bvqK5osuVkjvUW585YJMQ7MhKu6tqFpHHSO4z5OSC5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white text-sm font-label">Atelier Créatif - ECODIM</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Newsletter/Join -->
+<section class="px-6 py-20 bg-primary text-on-primary">
+<div class="max-w-4xl mx-auto text-center space-y-8">
+<h2 class="text-4xl font-headline font-bold italic">Prêt à servir ?</h2>
+<p class="text-xl text-on-primary-container leading-relaxed">Il y a une place pour chaque talent et chaque passion. Rejoignez l'une de nos équipes dès aujourd'hui.</p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-4">
+<input class="w-full md:w-80 px-6 py-4 rounded-lg bg-white/10 border-none text-white placeholder:text-white/50 focus:ring-2 focus:ring-secondary" placeholder="Votre adresse email" type="email"/>
+<button class="w-full md:w-auto px-8 py-4 bg-secondary text-on-secondary font-label font-bold rounded-lg hover:scale-105 transition-transform">
+                        Recevoir les infos
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full md:hidden flex justify-around items-center py-3 z-50 bg-white/90 dark:bg-zinc-950/90 backdrop-blur-lg rounded-t-2xl shadow-2xl">
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[10px] font-medium font-sans">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="text-[10px] font-medium font-sans">Sermons</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="music_note">music_note</span>
+<span class="text-[10px] font-medium font-sans">Musique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-amber-600 dark:text-amber-500" href="#">
+<span class="material-symbols-outlined" data-icon="church">church</span>
+<span class="text-[10px] font-medium font-sans">Ministères</span>
+</a>
+<a class="flex flex-col items-center justify-center text-zinc-400 dark:text-zinc-500" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="text-[10px] font-medium font-sans">Carte</span>
+</a>
+</nav>
+<!-- SideNavBar (Desktop Visual Only) -->
+<div class="hidden md:flex fixed left-0 top-0 flex-col h-full w-20 py-6 bg-zinc-50 dark:bg-zinc-950 border-r border-zinc-200 dark:border-zinc-800 z-40">
+<div class="flex-1 flex flex-col items-center space-y-8 pt-20">
+<span class="material-symbols-outlined text-zinc-400 hover:text-purple-800 cursor-pointer" data-icon="dashboard">dashboard</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-purple-800 cursor-pointer" data-icon="menu_book">menu_book</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-purple-800 cursor-pointer" data-icon="library_music">library_music</span>
+<span class="material-symbols-outlined text-amber-700 bg-amber-50 p-2 rounded-lg" data-icon="groups">groups</span>
+<span class="material-symbols-outlined text-zinc-400 hover:text-purple-800 cursor-pointer" data-icon="map">map</span>
+</div>
+<div class="flex flex-col items-center pb-8">
+<span class="material-symbols-outlined text-zinc-400 cursor-pointer" data-icon="settings">settings</span>
+</div>
+</div>
+</body></html>

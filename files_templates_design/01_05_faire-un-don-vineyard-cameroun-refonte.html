@@ -1,0 +1,350 @@
+<!-- Faire un Don - Vineyard Cameroun (Refonte) -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tableau de Bord Membre - Sacred Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,800;1,400;1,700&amp;family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#5c2e8f",
+              "secondary-container": "#fed255",
+              "primary-fixed": "#efdbff",
+              "on-tertiary-fixed-variant": "#614001",
+              "inverse-surface": "#332f36",
+              "tertiary-fixed": "#ffddb1",
+              "secondary-fixed": "#ffe08e",
+              "on-error": "#ffffff",
+              "surface-container-high": "#eee6ef",
+              "surface-container-highest": "#e8e0e9",
+              "on-secondary-fixed-variant": "#584400",
+              "surface-container": "#f4ebf5",
+              "tertiary-fixed-dim": "#f0be76",
+              "on-primary-container": "#cda0ff",
+              "surface-variant": "#e8e0e9",
+              "tertiary-container": "#603f00",
+              "primary-container": "#5b2d8e",
+              "secondary-fixed-dim": "#ecc246",
+              "on-surface": "#1e1a21",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "outline-variant": "#cdc3d2",
+              "tertiary": "#432a00",
+              "primary-fixed-dim": "#dbb8ff",
+              "outline": "#7c7482",
+              "secondary": "#755b00",
+              "primary": "#431076",
+              "on-secondary-container": "#735a00",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#ffffff",
+              "surface-tint": "#7548a9",
+              "inverse-on-surface": "#f6eef7",
+              "on-surface-variant": "#4b4451",
+              "surface": "#fff7ff",
+              "surface-container-low": "#f9f1fa",
+              "on-primary-fixed": "#2b0053",
+              "background": "#fff7ff",
+              "surface-bright": "#fff7ff",
+              "on-tertiary": "#ffffff",
+              "on-background": "#1e1a21",
+              "error-container": "#ffdad6",
+              "error": "#ba1a1a",
+              "inverse-primary": "#dbb8ff",
+              "on-tertiary-container": "#dbab65",
+              "surface-dim": "#dfd7e1",
+              "on-tertiary-fixed": "#291800",
+              "on-secondary-fixed": "#241a00"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.glass-nav {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 247, 255, 0.8)
+    }
+.grain-overlay {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDSj0FTDTjAoM1nDNV88uaVIuh8JnNM3a4pq3RlSW2973DKbs1mCjqZgJVM4WeuB18XpovBf6B4kOchXHM1LdOwwxrm6L_UYpkrOxAbPbvvrHkGl35qRHnBFTLZDu5i1eBdsyDZ8A97v3aKq8T74bYPnfJoxbvwcLjbXBJa-UI3oFYm13sX4_8Ca2s3tpvh2zGEyFvuDeLru4T2Dqv17BDYJdhKaoGyoTRqZFr1F131tYDRBvB6GUvnCPxiCuFdcxOeGCnliahtQYHK);
+    opacity: 0.03
+    }</style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen flex overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="hidden md:flex flex-col h-screen w-64 bg-zinc-50 dark:bg-zinc-900 shadow-xl rounded-r-2xl z-40">
+<div class="flex flex-col h-full py-8 space-y-4">
+<div class="px-6 mb-8">
+<h1 class="font-headline italic text-2xl text-purple-900 dark:text-purple-300 font-bold">Sacred Sanctuary</h1>
+<p class="text-zinc-500 text-sm mt-1">Espace Membre</p>
+</div>
+<nav class="flex-1 space-y-2 px-2">
+<!-- Active Tab: Tableau de bord -->
+<a class="flex items-center space-x-3 bg-purple-100 dark:bg-purple-900/40 text-purple-900 dark:text-purple-200 font-bold rounded-lg mx-2 px-4 py-3 translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-headline text-lg tracking-wide">Tableau de bord</span>
+</a>
+<a class="flex items-center space-x-3 text-zinc-500 dark:text-zinc-400 hover:text-purple-700 hover:bg-amber-50 dark:hover:bg-amber-900/10 px-4 py-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-headline text-lg tracking-wide">Mon Profil</span>
+</a>
+<a class="flex items-center space-x-3 text-zinc-500 dark:text-zinc-400 hover:text-purple-700 hover:bg-amber-50 dark:hover:bg-amber-900/10 px-4 py-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="font-headline text-lg tracking-wide">Historique des Dons</span>
+</a>
+<a class="flex items-center space-x-3 text-zinc-500 dark:text-zinc-400 hover:text-purple-700 hover:bg-amber-50 dark:hover:bg-amber-900/10 px-4 py-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-headline text-lg tracking-wide">Petits Groupes</span>
+</a>
+</nav>
+<div class="px-6 pt-4">
+<button class="w-full bg-primary text-on-primary py-3 rounded-lg font-bold shadow-lg hover:bg-on-primary-fixed-variant transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+                    Faire un Don
+                </button>
+</div>
+<div class="px-2 mt-auto">
+<a class="flex items-center space-x-3 text-zinc-500 dark:text-zinc-400 hover:text-error px-4 py-3 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-headline text-lg tracking-wide">Déconnexion</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 overflow-y-auto relative">
+<div class="absolute inset-0 grain-overlay pointer-events-none"></div>
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 left-0 md:left-64 z-30 glass-nav flex justify-between items-center px-6 py-4 shadow-sm">
+<div class="flex items-center gap-4">
+<span class="md:hidden material-symbols-outlined text-primary cursor-pointer" data-icon="menu">menu</span>
+<span class="font-headline font-bold text-xl text-purple-900 dark:text-purple-400">Vue d'ensemble</span>
+</div>
+<div class="flex items-center space-y-0 space-x-4">
+<div class="relative hidden sm:block">
+<input class="bg-surface-container border-none rounded-full px-4 py-2 text-sm focus:ring-2 focus:ring-primary-container w-48 lg:w-64 transition-all" placeholder="Rechercher..." type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-2 text-outline text-lg" data-icon="search">search</span>
+</div>
+<button class="p-2 rounded-full hover:bg-purple-50 transition-colors">
+<span class="material-symbols-outlined text-zinc-600" data-icon="notifications">notifications</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-primary-fixed overflow-hidden border-2 border-primary-container">
+<img class="w-full h-full object-cover" data-alt="Member Profile Avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaksJKXi6G6KrZT2j1XLsLnydb9EpfGtPcLKNbugY61DpKeaJpO3fOIm9TTEnk-AkrDWViaHvxdy0MeZwd_1i4qo6Gdfb21ixU6XMugs_HBAHz7Bo8C_0KQPmLCwCX-up4usFiiUeCfsLcprRApNm5PSQpBBJtKPU7t0vbGMk25RfqI-Gr1pm1d6VixqN_ByeB4BGO-odgWKDg8mlFtl_3TMr8WcWQRAAEd0n-xXDcSoc2CKRVQsEgq81VH9QgBHNRrezcf2XsRAvV"/>
+</div>
+</div>
+</header>
+<!-- Content Body -->
+<div class="p-6 md:p-10 pt-24 md:pt-28 space-y-10 max-w-7xl mx-auto">
+<!-- Welcome Header -->
+<section class="space-y-2">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface">
+                    Bienvenue chez vous, <span class="italic text-primary font-bold">Jean-Paul</span>
+</h2>
+<p class="text-on-surface-variant body-large max-w-2xl leading-relaxed">
+                    "Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux." — Matthieu 18:20
+                </p>
+</section>
+<!-- Bento Grid Dashboard -->
+<div class="grid grid-cols-1 md:grid-cols-6 gap-6">
+<!-- Donation Summary (3 cols) -->
+<div class="md:col-span-3 bg-surface-container-low rounded-2xl p-6 shadow-lg flex flex-col justify-between overflow-hidden relative group">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl text-secondary" data-icon="token">token</span>
+</div>
+<div>
+<div class="flex justify-between items-start mb-6">
+<h3 class="font-headline text-2xl font-bold">Résumé des Dons</h3>
+<span class="bg-secondary-container text-on-secondary-container text-xs font-bold px-3 py-1 rounded-full">Mensuel</span>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-sm mb-2">
+<span class="text-on-surface-variant">Objectif de soutien local</span>
+<span class="font-bold">75%</span>
+</div>
+<div class="w-full h-3 bg-surface-container-high rounded-full">
+<div class="h-full bg-secondary rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<div class="pt-4 grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl">
+<p class="text-xs text-outline mb-1">Dernier don</p>
+<p class="text-xl font-bold text-primary">25,000 XAF</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl">
+<p class="text-xs text-outline mb-1">Total du mois</p>
+<p class="text-xl font-bold text-primary">85,000 XAF</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Spiritual Growth (3 cols) -->
+<div class="md:col-span-3 bg-primary-container text-on-primary-container rounded-2xl p-6 shadow-xl flex flex-col overflow-hidden relative">
+<div class="absolute bottom-0 right-0 w-32 h-32 bg-primary/20 rounded-tl-full blur-2xl"></div>
+<div class="relative z-10 flex flex-col h-full">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="auto_stories">auto_stories</span>
+<h3 class="font-headline text-2xl font-bold">Croissance Spirituelle</h3>
+</div>
+<div class="bg-white/10 backdrop-blur-md rounded-xl p-5 mb-6 border border-white/5">
+<p class="text-xs uppercase tracking-widest opacity-70 mb-2">Plan de lecture actuel</p>
+<h4 class="text-xl font-headline italic font-bold mb-3">L'Évangile de Jean</h4>
+<div class="flex items-center gap-2">
+<button class="bg-secondary text-on-secondary px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2 hover:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="play_arrow">play_arrow</span>
+                                    Continuer (Chapitre 4)
+                                </button>
+</div>
+</div>
+<div class="mt-auto">
+<p class="text-sm font-bold mb-3">Groupes recommandés :</p>
+<div class="flex -space-x-3">
+<div class="w-10 h-10 rounded-full border-2 border-primary-container bg-zinc-200 overflow-hidden" title="Groupe Étude Soir">
+<img class="w-full h-full object-cover" data-alt="Study group members" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsDIiMCe4h4MWqgEW5pgyzSm1OnxNjS1e4d7iGmn94zYqmf_mONGC_K758F3xxN-TgEByx9X3eLMm21uwvrFK4D4WC72FxGzI3W6b3BrOmcXlMh3opjrZFfmBeNz1aM86hVWfVhpvKdH1--mwfiDi5s96cVJN4ZnguJ-kOibGoFDzT4GRe-Vev51iKR_LZB7wqopi__HClzcd70LleLcXbn1yzX-HTiRJ87hgG_5vBCh4Mdt8rWOUFWuKuRgPozpsMio9muJ8T3i4Q"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary-container bg-zinc-300 overflow-hidden" title="Chorale">
+<img class="w-full h-full object-cover" data-alt="Choir rehearsal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMjGrq0rSgr1GVj_TbI_2MVRQ0BD6qMrLWLIbhDzZscTQD5iY1frQrfR1J3BayR4pkvEQbY-jZJezHpmtMJxwlQ73jMHt6oRQfQj2NXhpyN-2MfcHHJaBXLj0P1MqywQqQ8HA5qTUp2P3fT5uGbsHAQ39emG3iXmDFS6RD41khJUgxQTIYxxTpkiQU7zuO31S9vcP0kVpuaAnVCLVUinMdJtcEgdhuuKVUxKPf997a59N3EpQp18BXxxvD9RLY-Vai-L8ySABWjYT2"/>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary-container bg-primary-fixed-dim flex items-center justify-center text-xs font-bold text-on-primary-fixed">
+                                    +5
+                                </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Upcoming Events (4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-2xl p-6 shadow-lg border border-surface-container-high">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline text-2xl font-bold">Événements à Venir</h3>
+<a class="text-primary text-sm font-bold underline underline-offset-4" href="#">Voir calendrier</a>
+</div>
+<div class="space-y-4">
+<!-- Event 1 -->
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-lg bg-surface-container text-on-surface">
+<span class="text-xs uppercase font-bold">Dim</span>
+<span class="text-xl font-extrabold">12</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg group-hover:text-primary transition-colors">Culte de célébration du Dimanche</h4>
+<p class="text-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span> 09:00 - 11:30 | Sanctuaire Principal
+                                </p>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-secondary" data-icon="bookmark">bookmark</button>
+</div>
+<!-- Event 2 -->
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group">
+<div class="flex flex-col items-center justify-center w-14 h-14 rounded-lg bg-surface-container text-on-surface">
+<span class="text-xs uppercase font-bold">Mer</span>
+<span class="text-xl font-extrabold">15</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg group-hover:text-primary transition-colors">Atelier : Méditation et Prière</h4>
+<p class="text-sm text-outline flex items-center gap-1">
+<span class="material-symbols-outlined text-xs" data-icon="schedule">schedule</span> 18:30 - 20:00 | Salle Siloé
+                                </p>
+</div>
+<button class="material-symbols-outlined text-outline hover:text-secondary" data-icon="bookmark">bookmark</button>
+</div>
+</div>
+</div>
+<!-- Local Impact (2 cols) -->
+<div class="md:col-span-2 bg-surface rounded-2xl p-6 shadow-lg border border-secondary/20 relative overflow-hidden flex flex-col">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary/5 rounded-full -mr-8 -mt-8"></div>
+<h3 class="font-headline text-xl font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="volunteer_activism">volunteer_activism</span>
+                        Impact Local
+                    </h3>
+<div class="space-y-4 flex-1">
+<div class="border-l-4 border-secondary pl-3">
+<h4 class="text-sm font-bold">Projet "Eau Vive"</h4>
+<p class="text-xs text-on-surface-variant">Construction d'un puits à Yaoundé VII.</p>
+</div>
+<div class="border-l-4 border-primary pl-3">
+<h4 class="text-sm font-bold">Cantine Scolaire</h4>
+<p class="text-xs text-on-surface-variant">450 repas servis cette semaine.</p>
+</div>
+</div>
+<div class="mt-6 pt-4 border-t border-surface-container-high">
+<div class="flex items-center gap-3">
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full" style="width: 40%"></div>
+</div>
+<span class="text-[10px] font-bold text-outline">40%</span>
+</div>
+<p class="text-[10px] text-center mt-2 uppercase tracking-tighter text-outline">Progression Annuelle Missions</p>
+</div>
+</div>
+</div>
+<!-- Focus Content: Latest Sermon/Message -->
+<section class="mt-12">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl h-[300px] flex items-end group">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant sanctuary lighting with crosses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiv9Bb6EKl841fkNT4jHyCoQemT4h4B2RhciIc2dpWdmgKbm885FnfILNAROjSnBDrdX8QL6XGt1ZO6dDP-fvh5RzncO7gBN6CMjc2l4IDavvQ0Py7zlyPvzRqpi-naXJ2y1zgLwcG_LYvPgMaFY0nk1qH__ZHpZEHr0hlLoZ8kvjJC9SVYUqyERuPUy8rshWcUQ0zwfaAk14Z5RaUR1jFW1uQs5HdLNlhmPAt93lBrEJwbdjx5mJh-tF2iO6mNPt-zu3DNP-Ec5wF"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="relative p-8 w-full flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="space-y-2">
+<span class="bg-secondary text-on-secondary text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest">Dernier Message</span>
+<h3 class="font-headline text-3xl font-bold text-white italic">La Force du Silence</h3>
+<p class="text-primary-fixed text-sm">Par le Pasteur Samuel N. — Dimanche dernier</p>
+</div>
+<div class="flex items-center gap-4 bg-white/10 backdrop-blur-md p-2 rounded-full">
+<button class="w-12 h-12 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="play_arrow">play_arrow</span>
+</button>
+<div class="pr-6 hidden sm:block">
+<div class="h-1 w-32 bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-0 group-hover:w-full transition-all duration-[60s]"></div>
+</div>
+<div class="flex justify-between mt-1">
+<span class="text-[10px] text-white/70 font-mono">00:00</span>
+<span class="text-[10px] text-white/70 font-mono">45:12</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer / Mobile Nav -->
+<footer class="md:hidden fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-lg border-t-0 flex justify-around items-center py-3 z-50 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center text-amber-600 font-bold" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px]">Accueil</span>
+</a>
+<a class="flex flex-col items-center text-zinc-600" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="text-[10px]">Groupes</span>
+</a>
+<div class="relative -top-6">
+<button class="w-14 h-14 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center text-zinc-600" href="#">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="text-[10px]">Dons</span>
+</a>
+<a class="flex flex-col items-center text-zinc-600" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[10px]">Profil</span>
+</a>
+</footer>
+</main>
+</body></html>

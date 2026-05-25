@@ -1,0 +1,249 @@
+<!-- Rejoindre la Communauté -->
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#efdbff",
+              "on-error": "#ffffff",
+              "tertiary": "#432a00",
+              "on-background": "#1e1a21",
+              "on-tertiary-fixed-variant": "#614001",
+              "tertiary-fixed-dim": "#f0be76",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "on-surface": "#1e1a21",
+              "inverse-on-surface": "#f6eef7",
+              "error": "#ba1a1a",
+              "surface-tint": "#7548a9",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-secondary-container": "#735a00",
+              "on-secondary-fixed": "#241a00",
+              "on-primary-fixed-variant": "#5c2e8f",
+              "surface": "#fff7ff",
+              "secondary-fixed": "#ffe08e",
+              "tertiary-container": "#603f00",
+              "primary-fixed-dim": "#dbb8ff",
+              "on-surface-variant": "#4b4451",
+              "surface-container": "#f4ebf5",
+              "outline": "#7c7482",
+              "surface-container-highest": "#e8e0e9",
+              "secondary": "#755b00",
+              "surface-dim": "#dfd7e1",
+              "surface-container-high": "#eee6ef",
+              "background": "#fff7ff",
+              "on-tertiary-fixed": "#291800",
+              "on-tertiary-container": "#dbab65",
+              "inverse-surface": "#332f36",
+              "error-container": "#ffdad6",
+              "surface-container-low": "#f9f1fa",
+              "primary": "#431076",
+              "surface-bright": "#fff7ff",
+              "tertiary-fixed": "#ffddb1",
+              "on-secondary-fixed-variant": "#584400",
+              "secondary-fixed-dim": "#ecc246",
+              "secondary-container": "#fed255",
+              "primary-container": "#5b2d8e",
+              "outline-variant": "#cdc3d2",
+              "on-primary-fixed": "#2b0053",
+              "inverse-primary": "#dbb8ff",
+              "on-primary-container": "#cda0ff",
+              "surface-variant": "#e8e0e9"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.8rem", "xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+<!-- Top Navigation (Contextual Suppression: Hidden because it's a transactional flow, but structure kept for design integrity if needed) -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold italic text-[#5B2D8E] font-headline tracking-tight">Vineyard Cameroun</div>
+<div class="hidden md:flex items-center gap-8 font-label text-sm">
+<span class="text-slate-400">Zone 2 • Inscription</span>
+<span class="material-symbols-outlined text-primary" data-icon="church">church</span>
+</div>
+</div>
+</header>
+<main class="relative pt-24 pb-20 px-4 md:px-8 max-w-4xl mx-auto">
+<div class="grain-overlay fixed inset-0"></div>
+<!-- Hero Section -->
+<div class="mb-12 text-center">
+<h1 class="font-headline text-5xl md:text-6xl font-bold text-on-background mb-4 tracking-tight">
+                Rejoignez la <span class="italic text-secondary">famille</span>
+</h1>
+<p class="font-body text-body-large text-on-surface-variant max-w-xl mx-auto leading-relaxed">
+                Prenez part à l'aventure spirituelle de Vineyard Cameroun. Votre place vous attend dans notre communauté de la Zone 2.
+            </p>
+</div>
+<!-- Progress Stepper -->
+<div class="mb-12 relative flex justify-between items-center max-w-md mx-auto">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-highest -z-10 -translate-y-1/2"></div>
+<div class="absolute top-1/2 left-0 w-1/3 h-0.5 bg-primary -z-10 -translate-y-1/2"></div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold shadow-lg">1</div>
+<span class="text-xs font-semibold text-primary uppercase tracking-tighter">Identité</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white border-2 border-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">Engagement</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-white border-2 border-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<span class="text-xs font-semibold text-on-surface-variant uppercase tracking-tighter">Finaliser</span>
+</div>
+</div>
+<!-- Form Container -->
+<form class="space-y-12">
+<!-- Section 1: Identité -->
+<section class="bg-surface-container-low p-8 md:p-12 rounded-2xl shadow-sm border border-white/40">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="badge">badge</span>
+<h2 class="font-headline text-2xl font-bold">Identité &amp; Coordonnées</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Nom complet</label>
+<input class="w-full bg-white border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20 placeholder:text-slate-300" placeholder="Ex: Jean-Baptiste Nguemo" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Adresse Email</label>
+<input class="w-full bg-white border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20 placeholder:text-slate-300" placeholder="jean.baptiste@vineyard.cm" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Téléphone</label>
+<div class="flex gap-2">
+<span class="flex items-center px-4 bg-white rounded-lg text-slate-400 font-medium">+237</span>
+<input class="flex-1 bg-white border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20 placeholder:text-slate-300" placeholder="6XX XXX XXX" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Ville de résidence</label>
+<select class="w-full bg-white border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20 text-on-background">
+<option>Douala</option>
+<option>Yaoundé</option>
+<option>Bafoussam</option>
+<option>Autre</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Section 2: Engagement Spirituel -->
+<section class="bg-surface-container-lowest p-8 md:p-12 rounded-2xl shadow-lg border border-primary/5">
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="favorite">favorite</span>
+<h2 class="font-headline text-2xl font-bold">Votre Église Locale</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<label class="block text-sm font-semibold text-on-surface-variant">Église Locale choisie</label>
+<div class="grid grid-cols-1 gap-3">
+<label class="flex items-center p-4 rounded-xl border-2 border-surface-container-high cursor-pointer hover:border-primary transition-colors bg-white group">
+<input class="text-primary focus:ring-primary border-slate-300" name="church" type="radio"/>
+<div class="ml-4">
+<span class="block font-bold text-on-surface">Vineyard Akwa</span>
+<span class="text-xs text-on-surface-variant">Zone 2 - Douala</span>
+</div>
+</label>
+<label class="flex items-center p-4 rounded-xl border-2 border-primary cursor-pointer transition-colors bg-primary-fixed/30">
+<input checked="" class="text-primary focus:ring-primary border-slate-300" name="church" type="radio"/>
+<div class="ml-4">
+<span class="block font-bold text-on-surface">Vineyard Bonapriso</span>
+<span class="text-xs text-on-surface-variant">Zone 2 - Douala</span>
+</div>
+</label>
+<label class="flex items-center p-4 rounded-xl border-2 border-surface-container-high cursor-pointer hover:border-primary transition-colors bg-white">
+<input class="text-primary focus:ring-primary border-slate-300" name="church" type="radio"/>
+<div class="ml-4">
+<span class="block font-bold text-on-surface">Vineyard Logbessou</span>
+<span class="text-xs text-on-surface-variant">Zone 2 - Douala</span>
+</div>
+</label>
+</div>
+</div>
+<div class="space-y-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Ministère d'intérêt</label>
+<select class="w-full bg-surface-container-low border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20">
+<option>Louange &amp; Adoration</option>
+<option>Intercession</option>
+<option>Accueil &amp; Hospitalité</option>
+<option>Médias &amp; Technique</option>
+<option>Enfants (V-Kids)</option>
+<option>Évangélisation</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-on-surface-variant ml-1">Date de conversion <span class="text-[10px] uppercase text-slate-400 font-normal italic ml-1">(Optionnel)</span></label>
+<input class="w-full bg-surface-container-low border-none rounded-lg p-4 shadow-sm focus:ring-2 focus:ring-primary/20" type="date"/>
+<p class="text-[11px] text-on-surface-variant italic leading-tight mt-1">Nous aimons célébrer les étapes de votre marche avec Christ.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Media Visual Accent -->
+<div class="relative h-64 w-full rounded-2xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Modern church interior with soft atmospheric purple lighting, silhouettes of people in prayer, and golden candle accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6m9sbMY2NUTj-WmZ5Ue52c-hguaSFYce5JTG8SvqxfjSEY6CENHNkhPSjexkMnc-SvbcRiHuyQszcd1fZZUT0HnFFA9SWtUZK7QL01DXATnK5AKvUCdz2GCdjbvlGhoiA0ho_U7la9L1-UdYAsBE7Pg4yyIG3N-yc-p_79Tw15NoR0yNUtsVSFSRbiHFzJdHbek7ig8_GgALcH6XuOz7arpT9jet9wdpwGPZKmqZ1UIoA5Bk_etI5jAB6DHVWRzVAH-dQF30AYjy9"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex items-end p-8">
+<p class="font-headline italic text-2xl text-white">« Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d'eux. »</p>
+</div>
+</div>
+<!-- Footer Controls -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-6 pt-6 border-t border-surface-container-highest">
+<button class="text-on-surface-variant font-semibold flex items-center gap-2 hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-sm" data-icon="arrow_back">arrow_back</span>
+                    Retour au site
+                </button>
+<div class="flex gap-4 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-12 py-4 bg-primary text-white rounded-xl font-bold shadow-lg hover:bg-primary-container transition-all hover:scale-105 active:scale-95" type="submit">
+                        Continuer l'inscription
+                    </button>
+</div>
+</div>
+</form>
+</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-slate-200 bg-slate-50 mt-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 py-12 w-full max-w-7xl mx-auto">
+<div class="flex flex-col gap-2 mb-8 md:mb-0">
+<span class="font-['Noto_Serif'] italic text-[#C9A227] text-xl font-bold">Vineyard Cameroun</span>
+<p class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400">© 2024 Vineyard Cameroun. La Modern Liturgie.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#5B2D8E] transition-colors duration-200" href="#">Mentions Légales</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#5B2D8E] transition-colors duration-200" href="#">Contact</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-[#C9A227] hover:text-[#5B2D8E] transition-colors duration-200" href="#">Donations</a>
+<a class="font-['Inter'] text-xs uppercase tracking-widest text-slate-400 hover:text-[#5B2D8E] transition-colors duration-200" href="#">Confidentialité</a>
+</div>
+</div>
+</footer>
+</body></html>
